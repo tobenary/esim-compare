@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-11-28T22:44Z",
+   "fetchedAt": "2026-11-29T13:40Z",
    "error": null,
    "plans": [
     {
@@ -17603,7 +17603,7 @@
   },
   "Airalo": {
    "status": "ok",
-   "fetchedAt": "2026-11-28T13:27Z",
+   "fetchedAt": "2026-11-29T13:40Z",
    "error": null,
    "plans": [
     {
@@ -24989,9 +24989,9 @@
    ]
   },
   "WeSIM": {
-   "status": "stale",
-   "fetchedAt": "2026-11-26T14:12Z",
-   "error": "only 0 WeSIM pages had plans: layout changed?",
+   "status": "ok",
+   "fetchedAt": "2026-11-29T13:40Z",
+   "error": null,
    "plans": [
     {
      "days": "7",
@@ -34407,7 +34407,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-11-28T13:27Z",
+   "fetchedAt": "2026-11-29T13:40Z",
    "error": null,
    "plans": [
     {
@@ -34524,7 +34524,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-11-28T22:44Z",
+   "fetchedAt": "2026-11-29T13:40Z",
    "error": null,
    "plans": [
     {
@@ -44531,7 +44531,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-11-28T13:27Z",
+   "fetchedAt": "2026-11-29T13:40Z",
    "error": null,
    "plans": [
     {
@@ -58398,7 +58398,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-11-28T22:44Z",
+   "fetchedAt": "2026-11-29T13:40Z",
    "error": null,
    "plans": [
     {
@@ -68265,7 +68265,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-11-28T13:27Z",
+   "fetchedAt": "2026-11-29T13:40Z",
    "error": null,
    "plans": [
     {
@@ -76452,7 +76452,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-11-28T13:27Z",
+   "fetchedAt": "2026-11-29T13:40Z",
    "error": null,
    "plans": [
     {
@@ -99309,7 +99309,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-11-28T22:44Z",
+   "fetchedAt": "2026-11-29T13:40Z",
    "error": null,
    "plans": [
     {
@@ -113150,5 +113150,5 @@
    ]
   }
  },
- "updatedAt": "2026-11-28T22:44Z"
+ "updatedAt": "2026-11-29T13:40Z"
 }
