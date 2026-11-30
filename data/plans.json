@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.9127,
-  "ILS": 0.2758,
+  "USD": 0.9179,
+  "ILS": 0.2772,
   "CHF": 1.0804
  },
- "ratesAsOf": "2026-11-27",
+ "ratesAsOf": "2026-11-30",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:16Z",
    "error": null,
    "plans": [
     {
@@ -34524,7 +34524,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:16Z",
    "error": null,
    "plans": [
     {
@@ -43928,6 +43928,16 @@
      "url": "https://www.airhubapp.com/esim/asia-pacific"
     },
     {
+     "days": "15",
+     "region": "asia",
+     "gb": 300.0,
+     "price": 29.99,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/asia-pacific"
+    },
+    {
      "days": "10",
      "region": "asia",
      "gb": 999,
@@ -43942,6 +43952,16 @@
      "region": "asia",
      "gb": 20.0,
      "price": 34.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/asia-pacific"
+    },
+    {
+     "days": "30",
+     "region": "asia",
+     "gb": 300.0,
+     "price": 34.99,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -58398,7 +58418,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:16Z",
    "error": null,
    "plans": [
     {
@@ -99309,7 +99329,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:16Z",
    "error": null,
    "plans": [
     {
@@ -113150,5 +113170,5 @@
    ]
   }
  },
- "updatedAt": "2026-11-29T13:40Z"
+ "updatedAt": "2026-11-30T15:16Z"
 }
