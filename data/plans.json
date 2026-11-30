@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:16Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
     {
@@ -17603,129 +17603,9 @@
   },
   "Airalo": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
-    {
-     "days": "3",
-     "region": "europe",
-     "gb": 999,
-     "price": 11.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "5",
-     "region": "europe",
-     "gb": 999,
-     "price": 17.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "7",
-     "region": "europe",
-     "gb": 999,
-     "price": 25.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "10",
-     "region": "europe",
-     "gb": 999,
-     "price": 30.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "15",
-     "region": "europe",
-     "gb": 999,
-     "price": 40.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "30",
-     "region": "europe",
-     "gb": 999,
-     "price": 60.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "3",
-     "region": "europe",
-     "gb": 1.0,
-     "price": 4.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "7",
-     "region": "europe",
-     "gb": 3.0,
-     "price": 9.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "15",
-     "region": "europe",
-     "gb": 5.0,
-     "price": 15.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "30",
-     "region": "europe",
-     "gb": 10.0,
-     "price": 20.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "90",
-     "region": "europe",
-     "gb": 20.0,
-     "price": 35.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "365",
-     "region": "europe",
-     "gb": 20.0,
-     "price": 40.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/europe-esim"
-    },
     {
      "days": "3",
      "region": "asia",
@@ -24990,7 +24870,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
     {
@@ -34407,7 +34287,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
     {
@@ -34524,7 +34404,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:16Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
     {
@@ -44551,7 +44431,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
     {
@@ -58418,7 +58298,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:16Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
     {
@@ -68285,7 +68165,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
     {
@@ -76472,7 +76352,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-11-29T13:40Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
     {
@@ -99329,7 +99209,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:16Z",
+   "fetchedAt": "2026-11-30T15:58Z",
    "error": null,
    "plans": [
     {
@@ -113170,5 +113050,5 @@
    ]
   }
  },
- "updatedAt": "2026-11-30T15:16Z"
+ "updatedAt": "2026-11-30T15:58Z"
 }
