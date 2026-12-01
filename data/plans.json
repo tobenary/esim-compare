@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T06:47Z",
    "error": null,
    "plans": [
     {
@@ -34404,7 +34404,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T06:47Z",
    "error": null,
    "plans": [
     {
@@ -58298,7 +58298,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T06:47Z",
    "error": null,
    "plans": [
     {
@@ -60189,6 +60189,16 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 5%",
+     "url": "https://www.gigsky.com/country/esim-in-united-arab-emirates"
+    },
+    {
+     "days": "1",
+     "region": "AE",
+     "gb": 999,
+     "price": 5.99,
+     "currency": "USD",
+     "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
+     "notes": "",
      "url": "https://www.gigsky.com/country/esim-in-united-arab-emirates"
     },
     {
@@ -62712,6 +62722,16 @@
      "url": "https://www.gigsky.com/all-countries"
     },
     {
+     "days": "1",
+     "region": "MF",
+     "gb": 999,
+     "price": 2.99,
+     "currency": "USD",
+     "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
+     "notes": "",
+     "url": "https://www.gigsky.com/all-countries"
+    },
+    {
      "days": "7",
      "region": "SK",
      "gb": 1.0,
@@ -63459,6 +63479,16 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 5%",
+     "url": "https://www.gigsky.com/all-countries"
+    },
+    {
+     "days": "1",
+     "region": "CI",
+     "gb": 999,
+     "price": 8.49,
+     "currency": "USD",
+     "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
+     "notes": "",
      "url": "https://www.gigsky.com/all-countries"
     },
     {
@@ -65222,6 +65252,16 @@
      "url": "https://www.gigsky.com/all-countries"
     },
     {
+     "days": "1",
+     "region": "CW",
+     "gb": 999,
+     "price": 7.99,
+     "currency": "USD",
+     "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
+     "notes": "",
+     "url": "https://www.gigsky.com/all-countries"
+    },
+    {
      "days": "7",
      "region": "EE",
      "gb": 1.0,
@@ -65378,6 +65418,16 @@
      "price": 42.74,
      "currency": "USD",
      "perks": "",
+     "notes": "כולל מבצע 5%",
+     "url": "https://www.gigsky.com/country/esim-in-haiti"
+    },
+    {
+     "days": "1",
+     "region": "HT",
+     "gb": 999,
+     "price": 14.24,
+     "currency": "USD",
+     "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
      "notes": "כולל מבצע 5%",
      "url": "https://www.gigsky.com/country/esim-in-haiti"
     },
@@ -99209,7 +99259,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T06:47Z",
    "error": null,
    "plans": [
     {
@@ -113050,5 +113100,5 @@
    ]
   }
  },
- "updatedAt": "2026-11-30T15:58Z"
+ "updatedAt": "2026-12-01T06:47Z"
 }
