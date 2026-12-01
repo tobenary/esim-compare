@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.9179,
-  "ILS": 0.2772,
+  "USD": 0.9168,
+  "ILS": 0.2827,
   "CHF": 1.0804
  },
- "ratesAsOf": "2026-11-30",
+ "ratesAsOf": "2026-12-01",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-01T06:47Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -17603,7 +17603,7 @@
   },
   "Airalo": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -24870,7 +24870,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -34287,7 +34287,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -34404,7 +34404,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-01T06:47Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -34471,7 +34471,7 @@
      "days": "30",
      "region": "europe",
      "gb": 50.0,
-     "price": 30.99,
+     "price": 27.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -34481,7 +34481,17 @@
      "days": "30",
      "region": "europe",
      "gb": 100.0,
-     "price": 39.99,
+     "price": 34.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/europe"
+    },
+    {
+     "days": "15",
+     "region": "europe",
+     "gb": 300.0,
+     "price": 39.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -34491,7 +34501,7 @@
      "days": "30",
      "region": "europe",
      "gb": 300.0,
-     "price": 59.99,
+     "price": 54.99,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -43808,16 +43818,6 @@
      "url": "https://www.airhubapp.com/esim/asia-pacific"
     },
     {
-     "days": "15",
-     "region": "asia",
-     "gb": 300.0,
-     "price": 29.99,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
-    },
-    {
      "days": "10",
      "region": "asia",
      "gb": 999,
@@ -43832,16 +43832,6 @@
      "region": "asia",
      "gb": 20.0,
      "price": 34.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
-    },
-    {
-     "days": "30",
-     "region": "asia",
-     "gb": 300.0,
-     "price": 34.99,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -44240,8 +44230,28 @@
     {
      "days": "30",
      "region": "IT",
+     "gb": 50.0,
+     "price": 25.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/italy"
+    },
+    {
+     "days": "30",
+     "region": "IT",
      "gb": 22.0,
      "price": 26.99,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/italy"
+    },
+    {
+     "days": "30",
+     "region": "IT",
+     "gb": 100.0,
+     "price": 32.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -44431,7 +44441,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -58298,7 +58308,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-01T06:47Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -68215,7 +68225,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -76402,7 +76412,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-11-30T15:58Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -99259,7 +99269,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-01T06:47Z",
+   "fetchedAt": "2026-12-01T22:57Z",
    "error": null,
    "plans": [
     {
@@ -99297,6 +99307,7 @@
       "BR",
       "BS",
       "BW",
+      "BY",
       "CA",
       "CD",
       "CF",
@@ -99337,6 +99348,7 @@
       "GR",
       "GT",
       "GW",
+      "GY",
       "HK",
       "HN",
       "HR",
@@ -99442,6 +99454,7 @@
       "VG",
       "VI",
       "VN",
+      "VU",
       "XK",
       "YT",
       "ZA",
@@ -99483,6 +99496,7 @@
       "BR",
       "BS",
       "BW",
+      "BY",
       "CA",
       "CD",
       "CF",
@@ -99523,6 +99537,7 @@
       "GR",
       "GT",
       "GW",
+      "GY",
       "HK",
       "HN",
       "HR",
@@ -99628,6 +99643,7 @@
       "VG",
       "VI",
       "VN",
+      "VU",
       "XK",
       "YT",
       "ZA",
@@ -99669,6 +99685,7 @@
       "BR",
       "BS",
       "BW",
+      "BY",
       "CA",
       "CD",
       "CF",
@@ -99709,6 +99726,7 @@
       "GR",
       "GT",
       "GW",
+      "GY",
       "HK",
       "HN",
       "HR",
@@ -99814,6 +99832,7 @@
       "VG",
       "VI",
       "VN",
+      "VU",
       "XK",
       "YT",
       "ZA",
@@ -99855,6 +99874,7 @@
       "BR",
       "BS",
       "BW",
+      "BY",
       "CA",
       "CD",
       "CF",
@@ -99895,6 +99915,7 @@
       "GR",
       "GT",
       "GW",
+      "GY",
       "HK",
       "HN",
       "HR",
@@ -100000,6 +100021,7 @@
       "VG",
       "VI",
       "VN",
+      "VU",
       "XK",
       "YT",
       "ZA",
@@ -100041,6 +100063,7 @@
       "BR",
       "BS",
       "BW",
+      "BY",
       "CA",
       "CD",
       "CF",
@@ -100081,6 +100104,7 @@
       "GR",
       "GT",
       "GW",
+      "GY",
       "HK",
       "HN",
       "HR",
@@ -100186,6 +100210,7 @@
       "VG",
       "VI",
       "VN",
+      "VU",
       "XK",
       "YT",
       "ZA",
@@ -100227,6 +100252,7 @@
       "BR",
       "BS",
       "BW",
+      "BY",
       "CA",
       "CD",
       "CF",
@@ -100267,6 +100293,7 @@
       "GR",
       "GT",
       "GW",
+      "GY",
       "HK",
       "HN",
       "HR",
@@ -100372,6 +100399,7 @@
       "VG",
       "VI",
       "VN",
+      "VU",
       "XK",
       "YT",
       "ZA",
@@ -100413,6 +100441,7 @@
       "BR",
       "BS",
       "BW",
+      "BY",
       "CA",
       "CD",
       "CF",
@@ -100453,6 +100482,7 @@
       "GR",
       "GT",
       "GW",
+      "GY",
       "HK",
       "HN",
       "HR",
@@ -100558,6 +100588,7 @@
       "VG",
       "VI",
       "VN",
+      "VU",
       "XK",
       "YT",
       "ZA",
@@ -100599,6 +100630,7 @@
       "BR",
       "BS",
       "BW",
+      "BY",
       "CA",
       "CD",
       "CF",
@@ -100639,6 +100671,7 @@
       "GR",
       "GT",
       "GW",
+      "GY",
       "HK",
       "HN",
       "HR",
@@ -100744,6 +100777,7 @@
       "VG",
       "VI",
       "VN",
+      "VU",
       "XK",
       "YT",
       "ZA",
@@ -113100,5 +113134,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-01T06:47Z"
+ "updatedAt": "2026-12-01T22:57Z"
 }
