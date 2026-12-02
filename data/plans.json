@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-01T22:57Z",
+   "fetchedAt": "2026-12-02T04:21Z",
    "error": null,
    "plans": [
     {
@@ -34404,7 +34404,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-01T22:57Z",
+   "fetchedAt": "2026-12-02T04:21Z",
    "error": null,
    "plans": [
     {
@@ -44181,17 +44181,7 @@
      "days": "7",
      "region": "IT",
      "gb": 3.0,
-     "price": 4.49,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
-    },
-    {
-     "days": "30",
-     "region": "IT",
-     "gb": 4.0,
-     "price": 8.49,
+     "price": 3.99,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -44201,7 +44191,7 @@
      "days": "30",
      "region": "IT",
      "gb": 7.0,
-     "price": 13.49,
+     "price": 6.99,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -44211,7 +44201,7 @@
      "days": "30",
      "region": "IT",
      "gb": 12.0,
-     "price": 18.49,
+     "price": 9.99,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -44221,7 +44211,17 @@
      "days": "30",
      "region": "IT",
      "gb": 17.0,
-     "price": 22.99,
+     "price": 13.99,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/italy"
+    },
+    {
+     "days": "30",
+     "region": "IT",
+     "gb": 22.0,
+     "price": 18.99,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -44232,16 +44232,6 @@
      "region": "IT",
      "gb": 50.0,
      "price": 25.9,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
-    },
-    {
-     "days": "30",
-     "region": "IT",
-     "gb": 22.0,
-     "price": 26.99,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -58308,7 +58298,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-01T22:57Z",
+   "fetchedAt": "2026-12-02T04:21Z",
    "error": null,
    "plans": [
     {
@@ -99269,7 +99259,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-01T22:57Z",
+   "fetchedAt": "2026-12-02T04:21Z",
    "error": null,
    "plans": [
     {
@@ -113134,5 +113124,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-01T22:57Z"
+ "updatedAt": "2026-12-02T04:21Z"
 }
