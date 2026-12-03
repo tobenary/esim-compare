@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-03T04:07Z",
+   "fetchedAt": "2026-12-03T04:53Z",
    "error": null,
    "plans": [
     {
@@ -34624,7 +34624,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-03T04:07Z",
+   "fetchedAt": "2026-12-03T04:53Z",
    "error": null,
    "plans": [
     {
@@ -41335,7 +41335,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/"
+     "url": "https://www.airhubapp.com/esim/chad"
     },
     {
      "days": "1",
@@ -41345,7 +41345,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/"
+     "url": "https://www.airhubapp.com/esim/chad"
     },
     {
      "days": "30",
@@ -41355,7 +41355,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/"
+     "url": "https://www.airhubapp.com/esim/chad"
     },
     {
      "days": "30",
@@ -41365,7 +41365,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/"
+     "url": "https://www.airhubapp.com/esim/chad"
     },
     {
      "days": "30",
@@ -41375,7 +41375,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/"
+     "url": "https://www.airhubapp.com/esim/chad"
     },
     {
      "days": "30",
@@ -41385,7 +41385,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/"
+     "url": "https://www.airhubapp.com/esim/chad"
     },
     {
      "days": "1",
@@ -58518,7 +58518,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-03T04:07Z",
+   "fetchedAt": "2026-12-03T04:53Z",
    "error": null,
    "plans": [
     {
@@ -99479,7 +99479,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-03T04:07Z",
+   "fetchedAt": "2026-12-03T04:53Z",
    "error": null,
    "plans": [
     {
@@ -113344,5 +113344,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-03T04:07Z"
+ "updatedAt": "2026-12-03T04:53Z"
 }
