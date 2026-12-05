@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.9236,
-  "ILS": 0.2827,
+  "USD": 0.9258,
+  "ILS": 0.2818,
   "CHF": 1.0804
  },
- "ratesAsOf": "2026-12-03",
+ "ratesAsOf": "2026-12-04",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T14:42Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -17603,7 +17603,7 @@
   },
   "Airalo": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T05:27Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -19881,6 +19881,26 @@
      "region": "TH",
      "gb": 10.0,
      "price": 11.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/thailand-esim"
+    },
+    {
+     "days": "90",
+     "region": "TH",
+     "gb": 20.0,
+     "price": 25.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/thailand-esim"
+    },
+    {
+     "days": "365",
+     "region": "TH",
+     "gb": 20.0,
+     "price": 30.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -25070,7 +25090,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T05:27Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -34487,7 +34507,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T05:27Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -34604,7 +34624,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T14:42Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -44931,7 +44951,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T05:27Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -58798,7 +58818,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T14:42Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -68715,7 +68735,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T05:27Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -76902,7 +76922,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T05:27Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -99759,7 +99779,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-04T14:42Z",
+   "fetchedAt": "2026-12-05T13:38Z",
    "error": null,
    "plans": [
     {
@@ -113624,5 +113644,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-04T14:42Z"
+ "updatedAt": "2026-12-05T13:38Z"
 }
