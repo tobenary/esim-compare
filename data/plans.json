@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -17603,7 +17603,7 @@
   },
   "Airalo": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -25090,7 +25090,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -34507,7 +34507,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -34624,7 +34624,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -44951,7 +44951,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -58818,7 +58818,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -68735,7 +68735,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -76922,7 +76922,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -99779,7 +99779,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-05T13:38Z",
+   "fetchedAt": "2026-12-06T13:49Z",
    "error": null,
    "plans": [
     {
@@ -113644,5 +113644,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-05T13:38Z"
+ "updatedAt": "2026-12-06T13:49Z"
 }
