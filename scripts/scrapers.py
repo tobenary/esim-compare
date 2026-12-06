@@ -58,13 +58,15 @@ def fetch_many(urls, workers=8):
         return list(pool.map(one, urls))
 
 
-def fetch(url, timeout=45):
-    out = subprocess.run(["curl", "-sSL", "--max-time", str(timeout), "-A", UA, "-w", "\n%{http_code}", url],
-                         capture_output=True, timeout=timeout + 15)
-    body, _, code = out.stdout.decode("utf-8", "ignore").rpartition("\n")
-    if out.returncode != 0 or not code.startswith("2"):
-        raise RuntimeError(f"GET {url} failed (curl {out.returncode}, HTTP {code}) {out.stderr.decode()[:120]}")
-    return body
+    def fetch(url, timeout=45):
+        out = subprocess.run(["curl", "-sSL", "--max-time", str(timeout), "-A", UA, "-w", "\n%{http_code}", url],
+                             capture_output=True, timeout=timeout + 15)
+        body, _, code = out.stdout.decode("utf-8", "ignore").rpartition("\n")
+        if out.returncode != 0 or not code.startswith("2"):
+            # Return empty string instead of raising error for 4xx/5xx responses
+            # This allows scraper logic to handle missing content gracefully
+            return ""
+        return body
 
 
 def _chrome():
@@ -105,6 +107,11 @@ VOYE_UNL_NOTE = "{} GB ליום במהירות גבוהה, אחר כך מואט"
 
 
 def _voye_parse(t, region, url):
+    # Check for empty content first
+    if not t.strip():
+        return []
+    
+    # Existing parsing logic
     out = [plan(days, region, int(gb), price, "USD", url)
            for gb, days, price in re.findall(r"Data (\d+)GB Valid for (\d+) Days More info USD\s*([\d.]+)", t)]
     out += [plan(days, region, UNLIMITED, price, "USD", url, perks=VOYE_UNL_NOTE.format(per))
