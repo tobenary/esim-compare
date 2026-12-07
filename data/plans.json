@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.9258,
-  "ILS": 0.2818,
+  "USD": 0.9204,
+  "ILS": 0.2792,
   "CHF": 1.0804
  },
- "ratesAsOf": "2026-12-04",
+ "ratesAsOf": "2026-12-07",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-06T13:49Z",
+   "fetchedAt": "2026-12-07T15:07Z",
    "error": null,
    "plans": [
     {
@@ -34624,7 +34624,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-06T13:49Z",
+   "fetchedAt": "2026-12-07T15:07Z",
    "error": null,
    "plans": [
     {
@@ -38885,7 +38885,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/czech-republic"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -38895,7 +38895,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/czech-republic"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -38905,7 +38905,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/czech-republic"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -38915,7 +38915,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/czech-republic"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -38925,7 +38925,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/czech-republic"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -38935,7 +38935,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/czech-republic"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -38945,7 +38945,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/czech-republic"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -38955,7 +38955,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/czech-republic"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -38965,7 +38965,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/czech-republic"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -38975,7 +38975,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/qatar"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -38985,7 +38985,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/qatar"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -38995,7 +38995,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/qatar"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39005,7 +39005,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/qatar"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39015,7 +39015,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/qatar"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39025,7 +39025,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/qatar"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39035,7 +39035,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/qatar"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -39045,7 +39045,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/poland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -39055,7 +39055,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/poland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39065,7 +39065,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/poland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39075,7 +39075,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/poland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39085,7 +39085,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/poland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39095,7 +39095,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/poland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39105,7 +39105,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/poland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39115,7 +39115,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/poland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -39125,7 +39125,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/poland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -40965,7 +40965,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/lithuania"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -40975,7 +40975,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/lithuania"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -40985,7 +40985,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/lithuania"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -40995,7 +40995,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/lithuania"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -41005,7 +41005,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/lithuania"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -41015,7 +41015,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/lithuania"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -41025,7 +41025,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/lithuania"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -41035,7 +41035,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/lithuania"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -41045,7 +41045,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/honduras"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -41055,7 +41055,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/honduras"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -41065,7 +41065,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/honduras"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -41075,7 +41075,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/honduras"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -41085,7 +41085,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/honduras"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -43595,7 +43595,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -43605,7 +43605,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43615,7 +43615,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43625,7 +43625,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "3",
@@ -43635,7 +43635,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43645,7 +43645,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "5",
@@ -43655,7 +43655,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43665,7 +43665,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -43675,7 +43675,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43685,7 +43685,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43695,7 +43695,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43705,7 +43705,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43715,7 +43715,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/uae"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -43725,7 +43725,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43735,7 +43735,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43745,7 +43745,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43755,7 +43755,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43765,7 +43765,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43775,7 +43775,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43785,7 +43785,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43795,7 +43795,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "10",
@@ -43805,7 +43805,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43815,7 +43815,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43825,7 +43825,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "90",
@@ -43835,7 +43835,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "90",
@@ -43845,7 +43845,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "90",
@@ -43855,7 +43855,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/global"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -43865,7 +43865,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/greece"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -43875,7 +43875,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/greece"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43885,7 +43885,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/greece"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43895,7 +43895,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/greece"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43905,7 +43905,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/greece"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43915,7 +43915,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/greece"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43925,7 +43925,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/greece"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -43935,7 +43935,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/israel"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43945,7 +43945,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/israel"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43955,7 +43955,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/israel"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43965,7 +43965,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/israel"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43975,7 +43975,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/israel"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43985,7 +43985,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/israel"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -43995,7 +43995,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/israel"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -44005,7 +44005,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44015,7 +44015,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44025,7 +44025,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44035,7 +44035,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44045,7 +44045,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44055,7 +44055,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "10",
@@ -44065,7 +44065,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "10",
@@ -44075,7 +44075,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44085,7 +44085,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44095,7 +44095,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "15",
@@ -44105,7 +44105,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44115,7 +44115,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44125,7 +44125,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44135,7 +44135,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/thailand"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44145,7 +44145,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -44155,7 +44155,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44165,7 +44165,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44175,7 +44175,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44185,7 +44185,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44195,7 +44195,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44205,7 +44205,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44215,7 +44215,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44225,7 +44225,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44235,7 +44235,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44245,7 +44245,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "15",
@@ -44255,7 +44255,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44265,7 +44265,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44275,7 +44275,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/switzerland"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -44285,7 +44285,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44295,7 +44295,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "3",
@@ -44305,7 +44305,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44315,7 +44315,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "5",
@@ -44325,7 +44325,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44335,7 +44335,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44345,7 +44345,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "10",
@@ -44355,7 +44355,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44365,7 +44365,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44375,7 +44375,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "10",
@@ -44385,7 +44385,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44395,7 +44395,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "15",
@@ -44405,7 +44405,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44415,7 +44415,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/asia-pacific"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44425,7 +44425,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -44435,7 +44435,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44445,7 +44445,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44455,7 +44455,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44465,7 +44465,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44475,7 +44475,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "10",
@@ -44485,7 +44485,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44495,7 +44495,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "15",
@@ -44505,7 +44505,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44515,7 +44515,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44525,7 +44525,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/japan"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44535,7 +44535,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44545,7 +44545,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44555,7 +44555,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44565,7 +44565,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44575,7 +44575,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44585,7 +44585,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44595,7 +44595,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44605,7 +44605,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "3",
@@ -44615,7 +44615,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/australia"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -44625,7 +44625,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/australia"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44635,7 +44635,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/australia"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "15",
@@ -44645,7 +44645,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/australia"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44655,7 +44655,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/australia"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44665,7 +44665,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/australia"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44675,7 +44675,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/australia"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44685,7 +44685,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/australia"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -44695,7 +44695,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44705,7 +44705,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44715,7 +44715,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44725,7 +44725,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44735,7 +44735,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44745,7 +44745,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44755,7 +44755,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44765,7 +44765,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/italy"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44775,7 +44775,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/canada"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -44785,7 +44785,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/canada"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "1",
@@ -44795,7 +44795,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/canada"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44805,7 +44805,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/canada"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44815,7 +44815,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/canada"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44825,7 +44825,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/canada"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44835,7 +44835,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/canada"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44845,7 +44845,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/canada"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44855,7 +44855,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/canada"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "7",
@@ -44865,7 +44865,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/africa"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44875,7 +44875,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/africa"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44885,7 +44885,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/africa"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44895,7 +44895,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/africa"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44905,7 +44905,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/africa"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44915,7 +44915,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/africa"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44925,7 +44925,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/africa"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "30",
@@ -44935,7 +44935,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/africa"
+     "url": "https://www.airhubapp.com/"
     },
     {
      "days": "10",
@@ -44945,7 +44945,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airhubapp.com/esim/africa"
+     "url": "https://www.airhubapp.com/"
     }
    ]
   },
@@ -58818,7 +58818,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-06T13:49Z",
+   "fetchedAt": "2026-12-07T15:07Z",
    "error": null,
    "plans": [
     {
@@ -99779,7 +99779,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-06T13:49Z",
+   "fetchedAt": "2026-12-07T15:07Z",
    "error": null,
    "plans": [
     {
@@ -99869,7 +99869,6 @@
       "IM",
       "IN",
       "IQ",
-      "IR",
       "IS",
       "IT",
       "JE",
@@ -99906,7 +99905,6 @@
       "MQ",
       "MS",
       "MT",
-      "MU",
       "MW",
       "MX",
       "MY",
@@ -99915,7 +99913,6 @@
       "NI",
       "NL",
       "NO",
-      "NP",
       "NZ",
       "OM",
       "PA",
@@ -100058,7 +100055,6 @@
       "IM",
       "IN",
       "IQ",
-      "IR",
       "IS",
       "IT",
       "JE",
@@ -100095,7 +100091,6 @@
       "MQ",
       "MS",
       "MT",
-      "MU",
       "MW",
       "MX",
       "MY",
@@ -100104,7 +100099,6 @@
       "NI",
       "NL",
       "NO",
-      "NP",
       "NZ",
       "OM",
       "PA",
@@ -100247,7 +100241,6 @@
       "IM",
       "IN",
       "IQ",
-      "IR",
       "IS",
       "IT",
       "JE",
@@ -100284,7 +100277,6 @@
       "MQ",
       "MS",
       "MT",
-      "MU",
       "MW",
       "MX",
       "MY",
@@ -100293,7 +100285,6 @@
       "NI",
       "NL",
       "NO",
-      "NP",
       "NZ",
       "OM",
       "PA",
@@ -100436,7 +100427,6 @@
       "IM",
       "IN",
       "IQ",
-      "IR",
       "IS",
       "IT",
       "JE",
@@ -100473,7 +100463,6 @@
       "MQ",
       "MS",
       "MT",
-      "MU",
       "MW",
       "MX",
       "MY",
@@ -100482,7 +100471,6 @@
       "NI",
       "NL",
       "NO",
-      "NP",
       "NZ",
       "OM",
       "PA",
@@ -100625,7 +100613,6 @@
       "IM",
       "IN",
       "IQ",
-      "IR",
       "IS",
       "IT",
       "JE",
@@ -100662,7 +100649,6 @@
       "MQ",
       "MS",
       "MT",
-      "MU",
       "MW",
       "MX",
       "MY",
@@ -100671,7 +100657,6 @@
       "NI",
       "NL",
       "NO",
-      "NP",
       "NZ",
       "OM",
       "PA",
@@ -100814,7 +100799,6 @@
       "IM",
       "IN",
       "IQ",
-      "IR",
       "IS",
       "IT",
       "JE",
@@ -100851,7 +100835,6 @@
       "MQ",
       "MS",
       "MT",
-      "MU",
       "MW",
       "MX",
       "MY",
@@ -100860,7 +100843,6 @@
       "NI",
       "NL",
       "NO",
-      "NP",
       "NZ",
       "OM",
       "PA",
@@ -101003,7 +100985,6 @@
       "IM",
       "IN",
       "IQ",
-      "IR",
       "IS",
       "IT",
       "JE",
@@ -101040,7 +101021,6 @@
       "MQ",
       "MS",
       "MT",
-      "MU",
       "MW",
       "MX",
       "MY",
@@ -101049,7 +101029,6 @@
       "NI",
       "NL",
       "NO",
-      "NP",
       "NZ",
       "OM",
       "PA",
@@ -101192,7 +101171,6 @@
       "IM",
       "IN",
       "IQ",
-      "IR",
       "IS",
       "IT",
       "JE",
@@ -101229,7 +101207,6 @@
       "MQ",
       "MS",
       "MT",
-      "MU",
       "MW",
       "MX",
       "MY",
@@ -101238,7 +101215,6 @@
       "NI",
       "NL",
       "NO",
-      "NP",
       "NZ",
       "OM",
       "PA",
@@ -113644,5 +113620,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-06T13:49Z"
+ "updatedAt": "2026-12-07T15:07Z"
 }
