@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T13:17Z",
+   "fetchedAt": "2026-12-13T19:22Z",
    "error": null,
    "plans": [
     {
@@ -17604,7 +17604,7 @@
   "Airalo": {
    "status": "stale",
    "fetchedAt": "2026-12-10T20:00Z",
-   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: costa-rica-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is di",
+   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: dominican-republic-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This pa",
    "plans": [
     {
      "days": "3",
@@ -22290,7 +22290,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-12T19:57Z",
+   "fetchedAt": "2026-12-13T19:22Z",
    "error": null,
    "plans": [
     {
@@ -31707,7 +31707,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-12T19:57Z",
+   "fetchedAt": "2026-12-13T19:22Z",
    "error": null,
    "plans": [
     {
@@ -31824,7 +31824,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T13:17Z",
+   "fetchedAt": "2026-12-13T19:22Z",
    "error": null,
    "plans": [
     {
@@ -42141,7 +42141,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-12T19:57Z",
+   "fetchedAt": "2026-12-13T19:22Z",
    "error": null,
    "plans": [
     {
@@ -56008,7 +56008,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T13:17Z",
+   "fetchedAt": "2026-12-13T19:22Z",
    "error": null,
    "plans": [
     {
@@ -56829,7 +56829,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/country/esim-in-iraq"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "15",
@@ -56839,7 +56839,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/country/esim-in-iraq"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -56849,7 +56849,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 15%",
-     "url": "https://www.gigsky.com/country/esim-in-iraq"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -56859,7 +56859,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 15%",
-     "url": "https://www.gigsky.com/country/esim-in-iraq"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "1",
@@ -56869,7 +56869,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/country/esim-in-iraq"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "7",
@@ -65925,7 +65925,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-12T19:57Z",
+   "fetchedAt": "2026-12-13T19:22Z",
    "error": null,
    "plans": [
     {
@@ -74112,7 +74112,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-12-12T19:57Z",
+   "fetchedAt": "2026-12-13T19:22Z",
    "error": null,
    "plans": [
     {
@@ -96969,7 +96969,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T13:17Z",
+   "fetchedAt": "2026-12-13T19:22Z",
    "error": null,
    "plans": [
     {
@@ -110746,5 +110746,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-13T13:17Z"
+ "updatedAt": "2026-12-13T19:22Z"
 }
