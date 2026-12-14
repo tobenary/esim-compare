@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.9242,
-  "ILS": 0.2783,
-  "CHF": 1.0756
+  "USD": 0.9299,
+  "ILS": 0.2799,
+  "CHF": 1.0746
  },
- "ratesAsOf": "2026-12-11",
+ "ratesAsOf": "2026-12-14",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T19:22Z",
+   "fetchedAt": "2026-12-14T21:24Z",
    "error": null,
    "plans": [
     {
@@ -17604,7 +17604,7 @@
   "Airalo": {
    "status": "stale",
    "fetchedAt": "2026-12-10T20:00Z",
-   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: dominican-republic-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This pa",
+   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: costa-rica-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is di",
    "plans": [
     {
      "days": "3",
@@ -22290,7 +22290,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T19:22Z",
+   "fetchedAt": "2026-12-14T21:24Z",
    "error": null,
    "plans": [
     {
@@ -31707,7 +31707,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T19:22Z",
+   "fetchedAt": "2026-12-14T21:24Z",
    "error": null,
    "plans": [
     {
@@ -31824,7 +31824,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T19:22Z",
+   "fetchedAt": "2026-12-14T21:24Z",
    "error": null,
    "plans": [
     {
@@ -32024,6 +32024,16 @@
      "price": 50.0,
      "currency": "USD",
      "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/usa"
+    },
+    {
+     "days": "90",
+     "region": "US",
+     "gb": 999,
+     "price": 190.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
      "url": "https://www.airhubapp.com/esim/usa"
     },
@@ -42141,7 +42151,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T19:22Z",
+   "fetchedAt": "2026-12-14T21:24Z",
    "error": null,
    "plans": [
     {
@@ -56008,7 +56018,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T19:22Z",
+   "fetchedAt": "2026-12-14T21:24Z",
    "error": null,
    "plans": [
     {
@@ -65925,7 +65935,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T19:22Z",
+   "fetchedAt": "2026-12-14T21:24Z",
    "error": null,
    "plans": [
     {
@@ -74112,7 +74122,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T19:22Z",
+   "fetchedAt": "2026-12-14T21:24Z",
    "error": null,
    "plans": [
     {
@@ -96969,7 +96979,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-13T19:22Z",
+   "fetchedAt": "2026-12-14T21:24Z",
    "error": null,
    "plans": [
     {
@@ -97084,7 +97094,6 @@
       "MG",
       "MK",
       "ML",
-      "MM",
       "MN",
       "MO",
       "MQ",
@@ -97262,7 +97271,6 @@
       "MG",
       "MK",
       "ML",
-      "MM",
       "MN",
       "MO",
       "MQ",
@@ -97440,7 +97448,6 @@
       "MG",
       "MK",
       "ML",
-      "MM",
       "MN",
       "MO",
       "MQ",
@@ -97618,7 +97625,6 @@
       "MG",
       "MK",
       "ML",
-      "MM",
       "MN",
       "MO",
       "MQ",
@@ -110746,5 +110752,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-13T19:22Z"
+ "updatedAt": "2026-12-14T21:24Z"
 }
