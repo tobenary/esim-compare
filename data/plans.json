@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.9299,
-  "ILS": 0.2799,
-  "CHF": 1.0746
+  "USD": 0.9317,
+  "ILS": 0.2776,
+  "CHF": 1.0728
  },
- "ratesAsOf": "2026-12-14",
+ "ratesAsOf": "2026-12-15",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-14T21:24Z",
+   "fetchedAt": "2026-12-15T16:44Z",
    "error": null,
    "plans": [
     {
@@ -31824,7 +31824,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-14T21:24Z",
+   "fetchedAt": "2026-12-15T16:44Z",
    "error": null,
    "plans": [
     {
@@ -31920,20 +31920,20 @@
     {
      "days": "30",
      "region": "europe",
-     "gb": 999,
-     "price": 45.9,
+     "gb": 300.0,
+     "price": 42.9,
      "currency": "USD",
-     "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
+     "perks": "",
      "notes": "",
      "url": "https://www.airhubapp.com/esim/europe"
     },
     {
      "days": "30",
      "region": "europe",
-     "gb": 300.0,
-     "price": 54.99,
+     "gb": 999,
+     "price": 45.9,
      "currency": "USD",
-     "perks": "",
+     "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
      "url": "https://www.airhubapp.com/esim/europe"
     },
@@ -33692,6 +33692,16 @@
      "region": "AT",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/austria"
+    },
+    {
+     "days": "30",
+     "region": "AT",
+     "gb": 300.0,
+     "price": 44.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -56018,7 +56028,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-14T21:24Z",
+   "fetchedAt": "2026-12-15T16:44Z",
    "error": null,
    "plans": [
     {
@@ -96979,7 +96989,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-14T21:24Z",
+   "fetchedAt": "2026-12-15T16:44Z",
    "error": null,
    "plans": [
     {
@@ -110752,5 +110762,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-14T21:24Z"
+ "updatedAt": "2026-12-15T16:44Z"
 }
