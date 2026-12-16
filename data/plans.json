@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.9317,
-  "ILS": 0.2776,
-  "CHF": 1.0728
+  "USD": 0.9342,
+  "ILS": 0.2765,
+  "CHF": 1.0723
  },
- "ratesAsOf": "2026-12-15",
+ "ratesAsOf": "2026-12-16",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T08:00Z",
+   "fetchedAt": "2026-12-16T15:33Z",
    "error": null,
    "plans": [
     {
@@ -22290,7 +22290,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T00:38Z",
+   "fetchedAt": "2026-12-16T15:33Z",
    "error": null,
    "plans": [
     {
@@ -31707,7 +31707,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T00:38Z",
+   "fetchedAt": "2026-12-16T15:33Z",
    "error": null,
    "plans": [
     {
@@ -31824,7 +31824,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T08:00Z",
+   "fetchedAt": "2026-12-16T15:33Z",
    "error": null,
    "plans": [
     {
@@ -32218,6 +32218,16 @@
      "url": "https://www.airhubapp.com/esim/france"
     },
     {
+     "days": "30",
+     "region": "FR",
+     "gb": 300.0,
+     "price": 59.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/france"
+    },
+    {
      "days": "7",
      "region": "BR",
      "gb": 1.0,
@@ -32442,6 +32452,16 @@
      "region": "DE",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/germany"
+    },
+    {
+     "days": "30",
+     "region": "DE",
+     "gb": 300.0,
+     "price": 59.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32948,6 +32968,16 @@
      "url": "https://www.airhubapp.com/esim/belgium"
     },
     {
+     "days": "30",
+     "region": "BE",
+     "gb": 300.0,
+     "price": 63.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/belgium"
+    },
+    {
      "days": "1",
      "region": "MY",
      "gb": 999,
@@ -33342,6 +33372,16 @@
      "region": "FI",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/finland"
+    },
+    {
+     "days": "30",
+     "region": "FI",
+     "gb": 300.0,
+     "price": 63.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -35338,6 +35378,16 @@
      "url": "https://www.airhubapp.com/esim/estonia"
     },
     {
+     "days": "30",
+     "region": "EE",
+     "gb": 300.0,
+     "price": 63.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/estonia"
+    },
+    {
      "days": "1",
      "region": "SI",
      "gb": 999,
@@ -36512,6 +36562,16 @@
      "region": "BG",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/bulgaria"
+    },
+    {
+     "days": "30",
+     "region": "BG",
+     "gb": 300.0,
+     "price": 59.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -38979,6 +39039,16 @@
     },
     {
      "days": "30",
+     "region": "HR",
+     "gb": 300.0,
+     "price": 59.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/croatia"
+    },
+    {
+     "days": "30",
      "region": "GP",
      "gb": 4.0,
      "price": 15.7,
@@ -39652,6 +39722,16 @@
      "region": "DK",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/denmark"
+    },
+    {
+     "days": "30",
+     "region": "DK",
+     "gb": 300.0,
+     "price": 63.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -41168,6 +41248,16 @@
      "url": "https://www.airhubapp.com/esim/greece"
     },
     {
+     "days": "30",
+     "region": "GR",
+     "gb": 300.0,
+     "price": 59.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/greece"
+    },
+    {
      "days": "7",
      "region": "IL",
      "gb": 1.0,
@@ -42191,7 +42281,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T00:38Z",
+   "fetchedAt": "2026-12-16T15:33Z",
    "error": null,
    "plans": [
     {
@@ -56058,7 +56148,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T08:00Z",
+   "fetchedAt": "2026-12-16T15:33Z",
    "error": null,
    "plans": [
     {
@@ -56069,7 +56159,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-afghanistan"
     },
     {
      "days": "15",
@@ -56079,7 +56169,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-afghanistan"
     },
     {
      "days": "30",
@@ -56089,7 +56179,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 15%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-afghanistan"
     },
     {
      "days": "7",
@@ -56879,7 +56969,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-iraq"
     },
     {
      "days": "15",
@@ -56889,7 +56979,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-iraq"
     },
     {
      "days": "30",
@@ -56899,7 +56989,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 15%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-iraq"
     },
     {
      "days": "30",
@@ -56909,7 +56999,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 15%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-iraq"
     },
     {
      "days": "1",
@@ -56919,7 +57009,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-iraq"
     },
     {
      "days": "7",
@@ -57069,7 +57159,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-laos"
     },
     {
      "days": "15",
@@ -57079,7 +57169,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-laos"
     },
     {
      "days": "30",
@@ -57089,7 +57179,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 15%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-laos"
     },
     {
      "days": "7",
@@ -58549,7 +58639,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-barbados"
     },
     {
      "days": "15",
@@ -58559,7 +58649,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-barbados"
     },
     {
      "days": "30",
@@ -58569,7 +58659,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 15%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-barbados"
     },
     {
      "days": "30",
@@ -58579,7 +58669,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 15%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-barbados"
     },
     {
      "days": "1",
@@ -58589,7 +58679,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-barbados"
     },
     {
      "days": "7",
@@ -65189,7 +65279,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-iran"
     },
     {
      "days": "15",
@@ -65199,7 +65289,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 10%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-iran"
     },
     {
      "days": "30",
@@ -65209,7 +65299,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 15%",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-iran"
     },
     {
      "days": "7",
@@ -65975,7 +66065,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T00:38Z",
+   "fetchedAt": "2026-12-16T15:33Z",
    "error": null,
    "plans": [
     {
@@ -74202,7 +74292,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T00:38Z",
+   "fetchedAt": "2026-12-16T15:33Z",
    "error": null,
    "plans": [
     {
@@ -97059,7 +97149,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T08:00Z",
+   "fetchedAt": "2026-12-16T15:33Z",
    "error": null,
    "plans": [
     {
@@ -110832,5 +110922,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-16T08:00Z"
+ "updatedAt": "2026-12-16T15:33Z"
 }
