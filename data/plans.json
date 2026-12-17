@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T00:54Z",
+   "fetchedAt": "2026-12-17T11:10Z",
    "error": null,
    "plans": [
     {
@@ -22290,7 +22290,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T15:33Z",
+   "fetchedAt": "2026-12-17T11:10Z",
    "error": null,
    "plans": [
     {
@@ -31707,7 +31707,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T15:33Z",
+   "fetchedAt": "2026-12-17T11:10Z",
    "error": null,
    "plans": [
     {
@@ -31824,7 +31824,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T00:54Z",
+   "fetchedAt": "2026-12-17T11:10Z",
    "error": null,
    "plans": [
     {
@@ -32058,16 +32058,6 @@
      "url": "https://www.airhubapp.com/esim/usa"
     },
     {
-     "days": "90",
-     "region": "US",
-     "gb": 999,
-     "price": 190.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/usa"
-    },
-    {
      "days": "7",
      "region": "north-america",
      "gb": 1.0,
@@ -32221,7 +32211,7 @@
      "days": "30",
      "region": "FR",
      "gb": 300.0,
-     "price": 59.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32388,6 +32378,16 @@
      "url": "https://www.airhubapp.com/esim/spain"
     },
     {
+     "days": "30",
+     "region": "ES",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/spain"
+    },
+    {
      "days": "1",
      "region": "DE",
      "gb": 999,
@@ -32461,7 +32461,7 @@
      "days": "30",
      "region": "DE",
      "gb": 300.0,
-     "price": 59.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32568,6 +32568,16 @@
      "url": "https://www.airhubapp.com/esim/turkey"
     },
     {
+     "days": "30",
+     "region": "TR",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/turkey"
+    },
+    {
      "days": "1",
      "region": "IE",
      "gb": 999,
@@ -32642,6 +32652,16 @@
      "region": "IE",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/ireland"
+    },
+    {
+     "days": "30",
+     "region": "IE",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32971,7 +32991,7 @@
      "days": "30",
      "region": "BE",
      "gb": 300.0,
-     "price": 63.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -33381,7 +33401,7 @@
      "days": "30",
      "region": "FI",
      "gb": 300.0,
-     "price": 63.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -33472,6 +33492,16 @@
      "region": "PT",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/portugal"
+    },
+    {
+     "days": "30",
+     "region": "PT",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -33592,6 +33622,16 @@
      "region": "GB",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/uk"
+    },
+    {
+     "days": "30",
+     "region": "GB",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -33771,7 +33811,7 @@
      "days": "30",
      "region": "AT",
      "gb": 300.0,
-     "price": 44.9,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -34138,6 +34178,16 @@
      "url": "https://www.airhubapp.com/esim/norway"
     },
     {
+     "days": "30",
+     "region": "NO",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/norway"
+    },
+    {
      "days": "1",
      "region": "LV",
      "gb": 999,
@@ -34212,6 +34262,16 @@
      "region": "LV",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/latvia"
+    },
+    {
+     "days": "30",
+     "region": "LV",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -34362,6 +34422,16 @@
      "region": "NL",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/netherlands"
+    },
+    {
+     "days": "30",
+     "region": "NL",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -35178,6 +35248,16 @@
      "url": "https://www.airhubapp.com/esim/andorra"
     },
     {
+     "days": "30",
+     "region": "AD",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/andorra"
+    },
+    {
      "days": "1",
      "region": "CR",
      "gb": 999,
@@ -35381,7 +35461,7 @@
      "days": "30",
      "region": "EE",
      "gb": 300.0,
-     "price": 63.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -35472,6 +35552,16 @@
      "region": "SI",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/slovenia"
+    },
+    {
+     "days": "30",
+     "region": "SI",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -36038,6 +36128,16 @@
      "url": "https://www.airhubapp.com/esim/cyprus"
     },
     {
+     "days": "30",
+     "region": "CY",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/cyprus"
+    },
+    {
      "days": "1",
      "region": "BB",
      "gb": 999,
@@ -36258,6 +36358,16 @@
      "url": "https://www.airhubapp.com/esim/czech-republic"
     },
     {
+     "days": "30",
+     "region": "CZ",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czech-republic"
+    },
+    {
      "days": "7",
      "region": "QA",
      "gb": 1.0,
@@ -36392,6 +36502,16 @@
      "region": "PL",
      "gb": 22.0,
      "price": 22.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/poland"
+    },
+    {
+     "days": "30",
+     "region": "PL",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -36571,7 +36691,7 @@
      "days": "30",
      "region": "BG",
      "gb": 300.0,
-     "price": 59.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -37028,6 +37148,16 @@
      "url": "https://www.airhubapp.com/esim/slovakia"
     },
     {
+     "days": "30",
+     "region": "SK",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/slovakia"
+    },
+    {
      "days": "1",
      "region": "CM",
      "gb": 999,
@@ -37330,7 +37460,7 @@
     {
      "days": "30",
      "region": "MT",
-     "gb": 17.0,
+     "gb": 22.0,
      "price": 19.9,
      "currency": "USD",
      "perks": "",
@@ -37340,7 +37470,7 @@
     {
      "days": "30",
      "region": "MT",
-     "gb": 22.0,
+     "gb": 17.0,
      "price": 19.9,
      "currency": "USD",
      "perks": "",
@@ -37362,6 +37492,16 @@
      "region": "MT",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/malta"
+    },
+    {
+     "days": "30",
+     "region": "MT",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -37452,6 +37592,16 @@
      "region": "IS",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/iceland"
+    },
+    {
+     "days": "30",
+     "region": "IS",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -37769,6 +37919,16 @@
     },
     {
      "days": "30",
+     "region": "LU",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/luxembourg"
+    },
+    {
+     "days": "30",
      "region": "NI",
      "gb": 4.0,
      "price": 14.5,
@@ -37946,6 +38106,16 @@
      "perks": "",
      "notes": "",
      "url": "https://www.airhubapp.com/esim/montenegro"
+    },
+    {
+     "days": "30",
+     "region": "VA",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/vatican-city"
     },
     {
      "days": "30",
@@ -38339,6 +38509,16 @@
     },
     {
      "days": "30",
+     "region": "LT",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/lithuania"
+    },
+    {
+     "days": "30",
      "region": "HN",
      "gb": 4.0,
      "price": 14.0,
@@ -38452,6 +38632,16 @@
      "region": "SE",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/sweden"
+    },
+    {
+     "days": "30",
+     "region": "SE",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -39041,7 +39231,7 @@
      "days": "30",
      "region": "HR",
      "gb": 300.0,
-     "price": 59.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -39589,6 +39779,16 @@
     },
     {
      "days": "30",
+     "region": "LI",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/liechtenstein"
+    },
+    {
+     "days": "30",
      "region": "GT",
      "gb": 4.0,
      "price": 14.0,
@@ -39731,7 +39931,7 @@
      "days": "30",
      "region": "DK",
      "gb": 300.0,
-     "price": 63.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -40379,6 +40579,16 @@
     },
     {
      "days": "30",
+     "region": "RO",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/romania"
+    },
+    {
+     "days": "30",
      "region": "GI",
      "gb": 4.0,
      "price": 8.5,
@@ -40552,6 +40762,16 @@
      "region": "HU",
      "gb": 100.0,
      "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/hungary"
+    },
+    {
+     "days": "30",
+     "region": "HU",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -41251,7 +41471,7 @@
      "days": "30",
      "region": "GR",
      "gb": 300.0,
-     "price": 59.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -41582,6 +41802,16 @@
      "region": "CH",
      "gb": 300.0,
      "price": 41.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/switzerland"
+    },
+    {
+     "days": "30",
+     "region": "CH",
+     "gb": 300.0,
+     "price": 43.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -42098,6 +42328,16 @@
      "url": "https://www.airhubapp.com/esim/italy"
     },
     {
+     "days": "30",
+     "region": "IT",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/italy"
+    },
+    {
      "days": "7",
      "region": "CA",
      "gb": 1.0,
@@ -42281,7 +42521,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T15:33Z",
+   "fetchedAt": "2026-12-17T11:10Z",
    "error": null,
    "plans": [
     {
@@ -56148,7 +56388,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T00:54Z",
+   "fetchedAt": "2026-12-17T11:10Z",
    "error": null,
    "plans": [
     {
@@ -66065,7 +66305,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T15:33Z",
+   "fetchedAt": "2026-12-17T11:10Z",
    "error": null,
    "plans": [
     {
@@ -74292,7 +74532,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-12-16T15:33Z",
+   "fetchedAt": "2026-12-17T11:10Z",
    "error": null,
    "plans": [
     {
@@ -95997,156 +96237,6 @@
     },
     {
      "days": "30",
-     "region": "AE",
-     "gb": 1,
-     "price": 4.35,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "30",
-     "region": "AE",
-     "gb": 2,
-     "price": 6.9,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "30",
-     "region": "AE",
-     "gb": 3,
-     "price": 9.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "30",
-     "region": "AE",
-     "gb": 5,
-     "price": 12.9,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "30",
-     "region": "AE",
-     "gb": 10,
-     "price": 20.9,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "30",
-     "region": "AE",
-     "gb": 20,
-     "price": 40.9,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "30",
-     "region": "AE",
-     "gb": 50,
-     "price": 99.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "1",
-     "region": "AE",
-     "gb": 999,
-     "price": 15.0,
-     "currency": "USD",
-     "perks": "ללא הגבלת נפח (שימוש הוגן), בדקו תנאים אצל הספק",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "3",
-     "region": "AE",
-     "gb": 999,
-     "price": 39.0,
-     "currency": "USD",
-     "perks": "ללא הגבלת נפח (שימוש הוגן), בדקו תנאים אצל הספק",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "5",
-     "region": "AE",
-     "gb": 999,
-     "price": 64.0,
-     "currency": "USD",
-     "perks": "ללא הגבלת נפח (שימוש הוגן), בדקו תנאים אצל הספק",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "7",
-     "region": "AE",
-     "gb": 999,
-     "price": 88.0,
-     "currency": "USD",
-     "perks": "ללא הגבלת נפח (שימוש הוגן), בדקו תנאים אצל הספק",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "10",
-     "region": "AE",
-     "gb": 999,
-     "price": 119.0,
-     "currency": "USD",
-     "perks": "ללא הגבלת נפח (שימוש הוגן), בדקו תנאים אצל הספק",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "15",
-     "region": "AE",
-     "gb": 999,
-     "price": 170.0,
-     "currency": "USD",
-     "perks": "ללא הגבלת נפח (שימוש הוגן), בדקו תנאים אצל הספק",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "20",
-     "region": "AE",
-     "gb": 999,
-     "price": 220.0,
-     "currency": "USD",
-     "perks": "ללא הגבלת נפח (שימוש הוגן), בדקו תנאים אצל הספק",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "30",
-     "region": "AE",
-     "gb": 999,
-     "price": 300.0,
-     "currency": "USD",
-     "perks": "ללא הגבלת נפח (שימוש הוגן), בדקו תנאים אצל הספק",
-     "notes": "",
-     "url": "https://esim.io/destinations/esim-united-arab-emirates"
-    },
-    {
-     "days": "30",
      "region": "GB",
      "gb": 1,
      "price": 2.2,
@@ -97149,7 +97239,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T00:54Z",
+   "fetchedAt": "2026-12-17T11:10Z",
    "error": null,
    "plans": [
     {
@@ -110922,5 +111012,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-17T00:54Z"
+ "updatedAt": "2026-12-17T11:10Z"
 }
