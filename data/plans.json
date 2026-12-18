@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T19:42Z",
+   "fetchedAt": "2026-12-18T10:43Z",
    "error": null,
    "plans": [
     {
@@ -17604,7 +17604,7 @@
   "Airalo": {
    "status": "stale",
    "fetchedAt": "2026-12-10T20:00Z",
-   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: dominican-republic-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This pa",
+   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: costa-rica-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is di",
    "plans": [
     {
      "days": "3",
@@ -22290,7 +22290,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T11:10Z",
+   "fetchedAt": "2026-12-18T10:43Z",
    "error": null,
    "plans": [
     {
@@ -31707,7 +31707,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T11:10Z",
+   "fetchedAt": "2026-12-18T10:43Z",
    "error": null,
    "plans": [
     {
@@ -31824,7 +31824,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T19:42Z",
+   "fetchedAt": "2026-12-18T10:43Z",
    "error": null,
    "plans": [
     {
@@ -42521,7 +42521,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T11:10Z",
+   "fetchedAt": "2026-12-18T10:43Z",
    "error": null,
    "plans": [
     {
@@ -56388,7 +56388,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T19:42Z",
+   "fetchedAt": "2026-12-18T10:43Z",
    "error": null,
    "plans": [
     {
@@ -66305,7 +66305,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T11:10Z",
+   "fetchedAt": "2026-12-18T10:43Z",
    "error": null,
    "plans": [
     {
@@ -70529,6 +70529,46 @@
      "url": "https://yesim.tech/country/kenya/"
     },
     {
+     "days": "7",
+     "region": "XK",
+     "gb": 1,
+     "price": 8.8,
+     "currency": "USD",
+     "perks": "דאטה בלבד",
+     "notes": "",
+     "url": "https://yesim.tech/country/kosovo/"
+    },
+    {
+     "days": "7",
+     "region": "XK",
+     "gb": 3,
+     "price": 17.05,
+     "currency": "USD",
+     "perks": "דאטה בלבד",
+     "notes": "מחיר מבצע (במקור 26.40$)",
+     "url": "https://yesim.tech/country/kosovo/"
+    },
+    {
+     "days": "15",
+     "region": "XK",
+     "gb": 5,
+     "price": 28.05,
+     "currency": "USD",
+     "perks": "דאטה בלבד",
+     "notes": "מחיר מבצע (במקור 44.00$)",
+     "url": "https://yesim.tech/country/kosovo/"
+    },
+    {
+     "days": "30",
+     "region": "XK",
+     "gb": 10,
+     "price": 56.1,
+     "currency": "USD",
+     "perks": "דאטה בלבד",
+     "notes": "מחיר מבצע (במקור 88.00$)",
+     "url": "https://yesim.tech/country/kosovo/"
+    },
+    {
      "days": "30",
      "region": "KW",
      "gb": 1,
@@ -72850,56 +72890,6 @@
     },
     {
      "days": "30",
-     "region": "RS",
-     "gb": 1,
-     "price": 2.75,
-     "currency": "USD",
-     "perks": "דאטה בלבד",
-     "notes": "",
-     "url": "https://yesim.tech/country/serbia/"
-    },
-    {
-     "days": "30",
-     "region": "RS",
-     "gb": 5,
-     "price": 10.56,
-     "currency": "USD",
-     "perks": "דאטה בלבד",
-     "notes": "מחיר מבצע (במקור 13.75$)",
-     "url": "https://yesim.tech/country/serbia/"
-    },
-    {
-     "days": "30",
-     "region": "RS",
-     "gb": 10,
-     "price": 17.6,
-     "currency": "USD",
-     "perks": "דאטה בלבד",
-     "notes": "מחיר מבצע (במקור 27.50$)",
-     "url": "https://yesim.tech/country/serbia/"
-    },
-    {
-     "days": "30",
-     "region": "RS",
-     "gb": 20,
-     "price": 24.2,
-     "currency": "USD",
-     "perks": "דאטה בלבד",
-     "notes": "מחיר מבצע (במקור 55.00$)",
-     "url": "https://yesim.tech/country/serbia/"
-    },
-    {
-     "days": "30",
-     "region": "RS",
-     "gb": 30,
-     "price": 30.8,
-     "currency": "USD",
-     "perks": "דאטה בלבד",
-     "notes": "מחיר מבצע (במקור 82.50$)",
-     "url": "https://yesim.tech/country/serbia/"
-    },
-    {
-     "days": "30",
      "region": "SC",
      "gb": 1,
      "price": 18.7,
@@ -74532,7 +74522,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T11:10Z",
+   "fetchedAt": "2026-12-18T10:43Z",
    "error": null,
    "plans": [
     {
@@ -97239,7 +97229,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-17T19:42Z",
+   "fetchedAt": "2026-12-18T10:43Z",
    "error": null,
    "plans": [
     {
@@ -111012,5 +111002,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-17T19:42Z"
+ "updatedAt": "2026-12-18T10:43Z"
 }
