@@ -2,8 +2,8 @@
  "rates": {
   "EUR": 1.0,
   "USD": 0.9336,
-  "ILS": 0.2775,
-  "CHF": 1.075
+  "ILS": 0.2816,
+  "CHF": 1.0761
  },
  "ratesAsOf": "2026-12-17",
  "providers": {
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-18T10:43Z",
+   "fetchedAt": "2026-12-18T16:46Z",
    "error": null,
    "plans": [
     {
@@ -31824,7 +31824,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-18T10:43Z",
+   "fetchedAt": "2026-12-18T16:46Z",
    "error": null,
    "plans": [
     {
@@ -37460,7 +37460,7 @@
     {
      "days": "30",
      "region": "MT",
-     "gb": 22.0,
+     "gb": 17.0,
      "price": 19.9,
      "currency": "USD",
      "perks": "",
@@ -37470,7 +37470,7 @@
     {
      "days": "30",
      "region": "MT",
-     "gb": 17.0,
+     "gb": 22.0,
      "price": 19.9,
      "currency": "USD",
      "perks": "",
@@ -56388,7 +56388,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-18T10:43Z",
+   "fetchedAt": "2026-12-18T16:46Z",
    "error": null,
    "plans": [
     {
@@ -97229,7 +97229,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-18T10:43Z",
+   "fetchedAt": "2026-12-18T16:46Z",
    "error": null,
    "plans": [
     {
@@ -111002,5 +111002,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-18T10:43Z"
+ "updatedAt": "2026-12-18T16:46Z"
 }
