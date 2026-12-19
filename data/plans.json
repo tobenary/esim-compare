@@ -2,8 +2,8 @@
  "rates": {
   "EUR": 1.0,
   "USD": 0.9342,
-  "ILS": 0.2775,
-  "CHF": 1.075
+  "ILS": 0.2816,
+  "CHF": 1.0761
  },
  "ratesAsOf": "2026-12-18",
  "providers": {
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-18T21:07Z",
+   "fetchedAt": "2026-12-19T00:24Z",
    "error": null,
    "plans": [
     {
@@ -31824,7 +31824,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-18T21:07Z",
+   "fetchedAt": "2026-12-19T00:24Z",
    "error": null,
    "plans": [
     {
@@ -56387,9 +56387,9 @@
    ]
   },
   "GigSky": {
-   "status": "stale",
-   "fetchedAt": "2026-12-18T16:46Z",
-   "error": "GET https://services.gigsky.com/cams/api/v4/planBundles/52386?startIndex=0&count=100&includeFreePlan=false&currency=USD failed (curl 28, HTTP 000) curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received\n",
+   "status": "ok",
+   "fetchedAt": "2026-12-19T00:24Z",
+   "error": null,
    "plans": [
     {
      "days": "7",
@@ -97229,7 +97229,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-18T21:07Z",
+   "fetchedAt": "2026-12-19T00:24Z",
    "error": null,
    "plans": [
     {
@@ -111002,5 +111002,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-18T21:07Z"
+ "updatedAt": "2026-12-19T00:24Z"
 }
