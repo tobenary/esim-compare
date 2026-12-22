@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.934,
-  "ILS": 0.2809,
+  "USD": 0.9355,
+  "ILS": 0.2792,
   "CHF": 1.0761
  },
- "ratesAsOf": "2026-12-21",
+ "ratesAsOf": "2026-12-22",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-22T11:57Z",
+   "fetchedAt": "2026-12-22T19:15Z",
    "error": null,
    "plans": [
     {
@@ -32084,7 +32084,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-22T11:57Z",
+   "fetchedAt": "2026-12-22T19:15Z",
    "error": null,
    "plans": [
     {
@@ -36526,6 +36526,106 @@
      "perks": "",
      "notes": "",
      "url": "https://www.airhubapp.com/esim/uzbekistan"
+    },
+    {
+     "days": "1",
+     "region": "CZ",
+     "gb": 999,
+     "price": 2.75,
+     "currency": "USD",
+     "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
+    },
+    {
+     "days": "7",
+     "region": "CZ",
+     "gb": 3.0,
+     "price": 4.5,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
+    },
+    {
+     "days": "30",
+     "region": "CZ",
+     "gb": 4.0,
+     "price": 5.5,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
+    },
+    {
+     "days": "30",
+     "region": "CZ",
+     "gb": 7.0,
+     "price": 10.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
+    },
+    {
+     "days": "30",
+     "region": "CZ",
+     "gb": 12.0,
+     "price": 14.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
+    },
+    {
+     "days": "30",
+     "region": "CZ",
+     "gb": 17.0,
+     "price": 16.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
+    },
+    {
+     "days": "30",
+     "region": "CZ",
+     "gb": 22.0,
+     "price": 19.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
+    },
+    {
+     "days": "30",
+     "region": "CZ",
+     "gb": 50.0,
+     "price": 26.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
+    },
+    {
+     "days": "30",
+     "region": "CZ",
+     "gb": 100.0,
+     "price": 35.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
+    },
+    {
+     "days": "30",
+     "region": "CZ",
+     "gb": 300.0,
+     "price": 43.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/czechia"
     },
     {
      "days": "7",
@@ -56488,7 +56588,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-22T11:57Z",
+   "fetchedAt": "2026-12-22T19:15Z",
    "error": null,
    "plans": [
     {
@@ -97379,7 +97479,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-22T11:57Z",
+   "fetchedAt": "2026-12-22T19:15Z",
    "error": null,
    "plans": [
     {
@@ -111152,5 +111252,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-22T11:57Z"
+ "updatedAt": "2026-12-22T19:15Z"
 }
