@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-23T05:52Z",
+   "fetchedAt": "2026-12-23T11:44Z",
    "error": null,
    "plans": [
     {
@@ -17684,7 +17684,7 @@
   "Airalo": {
    "status": "stale",
    "fetchedAt": "2026-12-21T12:11Z",
-   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: colombia-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is disp",
+   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: chile-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is display",
    "plans": [
     {
      "days": "3",
@@ -22550,7 +22550,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-22T11:57Z",
+   "fetchedAt": "2026-12-23T11:44Z",
    "error": null,
    "plans": [
     {
@@ -31967,7 +31967,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-22T11:57Z",
+   "fetchedAt": "2026-12-23T11:44Z",
    "error": null,
    "plans": [
     {
@@ -32084,7 +32084,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-23T05:52Z",
+   "fetchedAt": "2026-12-23T11:44Z",
    "error": null,
    "plans": [
     {
@@ -32311,7 +32311,7 @@
      "days": "30",
      "region": "US",
      "gb": 300.0,
-     "price": 50.0,
+     "price": 35.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -40849,6 +40849,56 @@
     },
     {
      "days": "30",
+     "region": "MK",
+     "gb": 4.0,
+     "price": 8.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/north-macedonia"
+    },
+    {
+     "days": "30",
+     "region": "MK",
+     "gb": 7.0,
+     "price": 11.5,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/north-macedonia"
+    },
+    {
+     "days": "30",
+     "region": "MK",
+     "gb": 12.0,
+     "price": 15.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/north-macedonia"
+    },
+    {
+     "days": "30",
+     "region": "MK",
+     "gb": 50.0,
+     "price": 45.49,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/north-macedonia"
+    },
+    {
+     "days": "30",
+     "region": "MK",
+     "gb": 100.0,
+     "price": 59.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/north-macedonia"
+    },
+    {
+     "days": "30",
      "region": "IQ",
      "gb": 4.0,
      "price": 9.5,
@@ -42721,7 +42771,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-22T11:57Z",
+   "fetchedAt": "2026-12-23T11:44Z",
    "error": null,
    "plans": [
     {
@@ -56588,7 +56638,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-23T05:52Z",
+   "fetchedAt": "2026-12-23T11:44Z",
    "error": null,
    "plans": [
     {
@@ -65509,7 +65559,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-mauritania"
     },
     {
      "days": "7",
@@ -65519,7 +65569,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-mauritania"
     },
     {
      "days": "15",
@@ -65529,7 +65579,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-mauritania"
     },
     {
      "days": "30",
@@ -65539,7 +65589,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.gigsky.com/all-countries"
+     "url": "https://www.gigsky.com/country/esim-in-mauritania"
     },
     {
      "days": "7",
@@ -66505,7 +66555,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-22T11:57Z",
+   "fetchedAt": "2026-12-23T11:44Z",
    "error": null,
    "plans": [
     {
@@ -74772,7 +74822,7 @@
   },
   "eSIM.io": {
    "status": "ok",
-   "fetchedAt": "2026-12-22T11:57Z",
+   "fetchedAt": "2026-12-23T11:44Z",
    "error": null,
    "plans": [
     {
@@ -97479,7 +97529,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-23T05:52Z",
+   "fetchedAt": "2026-12-23T11:44Z",
    "error": null,
    "plans": [
     {
@@ -111252,5 +111302,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-23T05:52Z"
+ "updatedAt": "2026-12-23T11:44Z"
 }
