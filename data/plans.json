@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T00:14Z",
+   "fetchedAt": "2026-12-24T06:05Z",
    "error": null,
    "plans": [
     {
@@ -32084,7 +32084,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T00:14Z",
+   "fetchedAt": "2026-12-24T06:05Z",
    "error": null,
    "plans": [
     {
@@ -56638,7 +56638,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T00:14Z",
+   "fetchedAt": "2026-12-24T06:05Z",
    "error": null,
    "plans": [
     {
@@ -65559,7 +65559,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-mauritania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "7",
@@ -65569,7 +65569,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-mauritania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "15",
@@ -65579,7 +65579,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-mauritania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -65589,7 +65589,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 30%",
-     "url": "https://www.gigsky.com/country/esim-in-mauritania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "7",
@@ -97529,7 +97529,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T00:14Z",
+   "fetchedAt": "2026-12-24T06:05Z",
    "error": null,
    "plans": [
     {
@@ -111302,5 +111302,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-24T00:14Z"
+ "updatedAt": "2026-12-24T06:05Z"
 }
