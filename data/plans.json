@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T06:05Z",
+   "fetchedAt": "2026-12-24T11:49Z",
    "error": null,
    "plans": [
     {
@@ -17684,7 +17684,7 @@
   "Airalo": {
    "status": "stale",
    "fetchedAt": "2026-12-21T12:11Z",
-   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: chile-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is display",
+   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: costa-rica-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is di",
    "plans": [
     {
      "days": "3",
@@ -22550,7 +22550,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-23T11:44Z",
+   "fetchedAt": "2026-12-24T11:49Z",
    "error": null,
    "plans": [
     {
@@ -31967,7 +31967,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-23T11:44Z",
+   "fetchedAt": "2026-12-24T11:49Z",
    "error": null,
    "plans": [
     {
@@ -32084,7 +32084,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T06:05Z",
+   "fetchedAt": "2026-12-24T11:49Z",
    "error": null,
    "plans": [
     {
@@ -42771,7 +42771,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-23T11:44Z",
+   "fetchedAt": "2026-12-24T11:49Z",
    "error": null,
    "plans": [
     {
@@ -56638,7 +56638,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T06:05Z",
+   "fetchedAt": "2026-12-24T11:49Z",
    "error": null,
    "plans": [
     {
@@ -66555,7 +66555,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-23T11:44Z",
+   "fetchedAt": "2026-12-24T11:49Z",
    "error": null,
    "plans": [
     {
@@ -74821,9 +74821,9 @@
    ]
   },
   "eSIM.io": {
-   "status": "ok",
+   "status": "stale",
    "fetchedAt": "2026-12-23T11:44Z",
-   "error": null,
+   "error": "only 0 eSIM.io pages had plans: layout changed?",
    "plans": [
     {
      "days": "30",
@@ -97529,7 +97529,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T06:05Z",
+   "fetchedAt": "2026-12-24T11:49Z",
    "error": null,
    "plans": [
     {
@@ -111302,5 +111302,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-24T06:05Z"
+ "updatedAt": "2026-12-24T11:49Z"
 }
