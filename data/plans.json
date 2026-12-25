@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.9365,
+  "USD": 0.935,
   "ILS": 0.2831,
   "CHF": 1.0761
  },
- "ratesAsOf": "2026-12-23",
+ "ratesAsOf": "2026-12-24",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T11:49Z",
+   "fetchedAt": "2026-12-25T11:43Z",
    "error": null,
    "plans": [
     {
@@ -17684,7 +17684,7 @@
   "Airalo": {
    "status": "stale",
    "fetchedAt": "2026-12-21T12:11Z",
-   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: costa-rica-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is di",
+   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: dominican-republic-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This pa",
    "plans": [
     {
      "days": "3",
@@ -22550,7 +22550,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T11:49Z",
+   "fetchedAt": "2026-12-25T11:43Z",
    "error": null,
    "plans": [
     {
@@ -31967,7 +31967,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T11:49Z",
+   "fetchedAt": "2026-12-25T11:43Z",
    "error": null,
    "plans": [
     {
@@ -32084,7 +32084,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T11:49Z",
+   "fetchedAt": "2026-12-25T11:43Z",
    "error": null,
    "plans": [
     {
@@ -42771,7 +42771,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T11:49Z",
+   "fetchedAt": "2026-12-25T11:43Z",
    "error": null,
    "plans": [
     {
@@ -47617,16 +47617,6 @@
     {
      "days": "7",
      "region": "global",
-     "gb": 1,
-     "price": 6.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://voyeglobal.com/esim/global/"
-    },
-    {
-     "days": "7",
-     "region": "global",
      "gb": 3,
      "price": 9.0,
      "currency": "USD",
@@ -47637,38 +47627,8 @@
     {
      "days": "30",
      "region": "global",
-     "gb": 5,
-     "price": 18.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://voyeglobal.com/esim/global/"
-    },
-    {
-     "days": "30",
-     "region": "global",
-     "gb": 6,
-     "price": 21.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://voyeglobal.com/esim/global/"
-    },
-    {
-     "days": "30",
-     "region": "global",
      "gb": 10,
      "price": 25.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://voyeglobal.com/esim/global/"
-    },
-    {
-     "days": "180",
-     "region": "global",
-     "gb": 10,
-     "price": 29.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -55935,16 +55895,6 @@
      "url": "https://voyeglobal.com/esim/ukraine/"
     },
     {
-     "days": "2",
-     "region": "AE",
-     "gb": 1,
-     "price": 3.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://voyeglobal.com/esim/united-arab-emirates/"
-    },
-    {
      "days": "7",
      "region": "AE",
      "gb": 4,
@@ -56638,7 +56588,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T11:49Z",
+   "fetchedAt": "2026-12-25T11:43Z",
    "error": null,
    "plans": [
     {
@@ -66555,7 +66505,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T11:49Z",
+   "fetchedAt": "2026-12-25T11:43Z",
    "error": null,
    "plans": [
     {
@@ -97529,7 +97479,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-24T11:49Z",
+   "fetchedAt": "2026-12-25T11:43Z",
    "error": null,
    "plans": [
     {
@@ -111302,5 +111252,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-24T11:49Z"
+ "updatedAt": "2026-12-25T11:43Z"
 }
