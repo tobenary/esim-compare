@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-27T08:43Z",
+   "fetchedAt": "2026-12-27T11:21Z",
    "error": null,
    "plans": [
     {
@@ -17684,7 +17684,7 @@
   "Airalo": {
    "status": "stale",
    "fetchedAt": "2026-12-21T12:11Z",
-   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: dominican-republic-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This pa",
+   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: costa-rica-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is di",
    "plans": [
     {
      "days": "3",
@@ -22550,7 +22550,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-26T11:12Z",
+   "fetchedAt": "2026-12-27T11:21Z",
    "error": null,
    "plans": [
     {
@@ -31967,7 +31967,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-26T11:12Z",
+   "fetchedAt": "2026-12-27T11:21Z",
    "error": null,
    "plans": [
     {
@@ -32084,7 +32084,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-27T08:43Z",
+   "fetchedAt": "2026-12-27T11:21Z",
    "error": null,
    "plans": [
     {
@@ -42338,86 +42338,6 @@
      "url": "https://www.airhubapp.com/esim/japan"
     },
     {
-     "days": "7",
-     "region": "south-america",
-     "gb": 1.0,
-     "price": 6.99,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
-    },
-    {
-     "days": "30",
-     "region": "south-america",
-     "gb": 3.0,
-     "price": 14.99,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
-    },
-    {
-     "days": "30",
-     "region": "south-america",
-     "gb": 5.0,
-     "price": 25.99,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
-    },
-    {
-     "days": "30",
-     "region": "south-america",
-     "gb": 10.0,
-     "price": 40.99,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
-    },
-    {
-     "days": "30",
-     "region": "south-america",
-     "gb": 15.0,
-     "price": 44.99,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
-    },
-    {
-     "days": "30",
-     "region": "south-america",
-     "gb": 20.0,
-     "price": 49.99,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
-    },
-    {
-     "days": "30",
-     "region": "south-america",
-     "gb": 50.0,
-     "price": 60.9,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
-    },
-    {
-     "days": "30",
-     "region": "south-america",
-     "gb": 100.0,
-     "price": 67.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/south-latin-america"
-    },
-    {
      "days": "3",
      "region": "AU",
      "gb": 1.0,
@@ -42771,7 +42691,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-26T11:12Z",
+   "fetchedAt": "2026-12-27T11:21Z",
    "error": null,
    "plans": [
     {
@@ -56588,7 +56508,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-27T08:43Z",
+   "fetchedAt": "2026-12-27T11:21Z",
    "error": null,
    "plans": [
     {
@@ -56849,7 +56769,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-bahrain"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "15",
@@ -56859,7 +56779,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-bahrain"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -56869,7 +56789,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-bahrain"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -56879,7 +56799,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 30%",
-     "url": "https://www.gigsky.com/country/esim-in-bahrain"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "1",
@@ -56889,7 +56809,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-bahrain"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "7",
@@ -60429,7 +60349,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-ireland"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "15",
@@ -60439,7 +60359,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-ireland"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -60449,7 +60369,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-ireland"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -60459,7 +60379,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 30%",
-     "url": "https://www.gigsky.com/country/esim-in-ireland"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "90",
@@ -60469,7 +60389,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 30%",
-     "url": "https://www.gigsky.com/country/esim-in-ireland"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "180",
@@ -60479,7 +60399,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 30%",
-     "url": "https://www.gigsky.com/country/esim-in-ireland"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "1",
@@ -60489,7 +60409,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-ireland"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "7",
@@ -60839,7 +60759,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-romania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "15",
@@ -60849,7 +60769,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-romania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -60859,7 +60779,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-romania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -60869,7 +60789,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 30%",
-     "url": "https://www.gigsky.com/country/esim-in-romania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "90",
@@ -60879,7 +60799,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 30%",
-     "url": "https://www.gigsky.com/country/esim-in-romania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "180",
@@ -60889,7 +60809,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 30%",
-     "url": "https://www.gigsky.com/country/esim-in-romania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "1",
@@ -60899,7 +60819,7 @@
      "currency": "USD",
      "perks": "ללא הגבלה, מחיר ליום (אפשר לבחור כמה ימים)",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-romania"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "7",
@@ -65799,7 +65719,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-south-sudan"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "7",
@@ -65809,7 +65729,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-south-sudan"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "15",
@@ -65819,7 +65739,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-south-sudan"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "15",
@@ -65829,7 +65749,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 20%",
-     "url": "https://www.gigsky.com/country/esim-in-south-sudan"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "30",
@@ -65839,7 +65759,7 @@
      "currency": "USD",
      "perks": "",
      "notes": "כולל מבצע 30%",
-     "url": "https://www.gigsky.com/country/esim-in-south-sudan"
+     "url": "https://www.gigsky.com/all-countries"
     },
     {
      "days": "7",
@@ -66505,7 +66425,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-26T11:12Z",
+   "fetchedAt": "2026-12-27T11:21Z",
    "error": null,
    "plans": [
     {
@@ -97479,7 +97399,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-27T08:43Z",
+   "fetchedAt": "2026-12-27T11:21Z",
    "error": null,
    "plans": [
     {
@@ -111252,5 +111172,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T08:43Z"
+ "updatedAt": "2026-12-27T11:21Z"
 }
