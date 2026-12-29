@@ -1,11 +1,11 @@
 {
  "rates": {
   "EUR": 1.0,
-  "USD": 0.935,
-  "ILS": 0.2831,
+  "USD": 0.9366,
+  "ILS": 0.2817,
   "CHF": 1.0761
  },
- "ratesAsOf": "2026-12-24",
+ "ratesAsOf": "2026-12-28",
  "providers": {
   "World8": {
    "status": "stale",
@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-28T13:34Z",
+   "fetchedAt": "2026-12-29T12:56Z",
    "error": null,
    "plans": [
     {
@@ -17684,7 +17684,7 @@
   "Airalo": {
    "status": "stale",
    "fetchedAt": "2026-12-21T12:11Z",
-   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: dominican-republic-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This pa",
+   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: colombia-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is disp",
    "plans": [
     {
      "days": "3",
@@ -22550,7 +22550,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-28T13:34Z",
+   "fetchedAt": "2026-12-29T12:56Z",
    "error": null,
    "plans": [
     {
@@ -31967,7 +31967,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-28T13:34Z",
+   "fetchedAt": "2026-12-29T12:56Z",
    "error": null,
    "plans": [
     {
@@ -32084,7 +32084,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-28T13:34Z",
+   "fetchedAt": "2026-12-29T12:56Z",
    "error": null,
    "plans": [
     {
@@ -42681,7 +42681,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-28T13:34Z",
+   "fetchedAt": "2026-12-29T12:56Z",
    "error": null,
    "plans": [
     {
@@ -56498,7 +56498,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-28T13:34Z",
+   "fetchedAt": "2026-12-29T12:56Z",
    "error": null,
    "plans": [
     {
@@ -66415,7 +66415,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-28T13:34Z",
+   "fetchedAt": "2026-12-29T12:56Z",
    "error": null,
    "plans": [
     {
@@ -97389,7 +97389,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-28T13:34Z",
+   "fetchedAt": "2026-12-29T12:56Z",
    "error": null,
    "plans": [
     {
@@ -111162,5 +111162,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-28T13:34Z"
+ "updatedAt": "2026-12-29T12:56Z"
 }
