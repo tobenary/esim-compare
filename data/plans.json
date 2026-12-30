@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-30T00:31Z",
+   "fetchedAt": "2026-12-30T12:07Z",
    "error": null,
    "plans": [
     {
@@ -17682,9 +17682,9 @@
    ]
   },
   "Airalo": {
-   "status": "stale",
-   "fetchedAt": "2026-12-21T12:11Z",
-   "error": "only 0 Airalo pages had packages: layout changed or blocked? last error: colombia-esim: Page.goto: Timeout 60000ms exceeded. | rows before failure: 0 | page text: www.airalo.com Performing security verification This website uses a security service to protect against malicious bots. This page is disp",
+   "status": "ok",
+   "fetchedAt": "2026-12-30T12:07Z",
+   "error": null,
    "plans": [
     {
      "days": "3",
@@ -17805,126 +17805,6 @@
      "perks": "",
      "notes": "",
      "url": "https://www.airalo.com/europe-esim"
-    },
-    {
-     "days": "3",
-     "region": "asia",
-     "gb": 999,
-     "price": 11.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "5",
-     "region": "asia",
-     "gb": 999,
-     "price": 17.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "7",
-     "region": "asia",
-     "gb": 999,
-     "price": 23.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "10",
-     "region": "asia",
-     "gb": 999,
-     "price": 32.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "15",
-     "region": "asia",
-     "gb": 999,
-     "price": 45.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "30",
-     "region": "asia",
-     "gb": 999,
-     "price": 65.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "3",
-     "region": "asia",
-     "gb": 3.0,
-     "price": 6.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "7",
-     "region": "asia",
-     "gb": 5.0,
-     "price": 10.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "15",
-     "region": "asia",
-     "gb": 5.0,
-     "price": 14.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "30",
-     "region": "asia",
-     "gb": 5.0,
-     "price": 15.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "90",
-     "region": "asia",
-     "gb": 20.0,
-     "price": 36.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
-    },
-    {
-     "days": "365",
-     "region": "asia",
-     "gb": 20.0,
-     "price": 40.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/asia-esim"
     },
     {
      "days": "3",
@@ -18088,123 +17968,103 @@
     },
     {
      "days": "3",
-     "region": "oceania",
+     "region": "US",
      "gb": 999,
      "price": 11.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "5",
-     "region": "oceania",
+     "region": "US",
      "gb": 999,
-     "price": 17.0,
+     "price": 18.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "7",
-     "region": "oceania",
+     "region": "US",
      "gb": 999,
      "price": 24.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "10",
-     "region": "oceania",
+     "region": "US",
      "gb": 999,
-     "price": 30.0,
+     "price": 32.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "15",
-     "region": "oceania",
+     "region": "US",
      "gb": 999,
-     "price": 42.0,
+     "price": 45.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "30",
-     "region": "oceania",
+     "region": "US",
      "gb": 999,
-     "price": 65.0,
+     "price": 59.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "3",
-     "region": "oceania",
-     "gb": 3.0,
-     "price": 6.0,
+     "region": "US",
+     "gb": 1.0,
+     "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "7",
-     "region": "oceania",
-     "gb": 5.0,
-     "price": 10.0,
+     "region": "US",
+     "gb": 3.0,
+     "price": 9.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "15",
-     "region": "oceania",
+     "region": "US",
      "gb": 5.0,
      "price": 13.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "30",
-     "region": "oceania",
+     "region": "US",
      "gb": 10.0,
-     "price": 24.0,
+     "price": 18.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
-    },
-    {
-     "days": "90",
-     "region": "oceania",
-     "gb": 20.0,
-     "price": 36.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
-    },
-    {
-     "days": "365",
-     "region": "oceania",
-     "gb": 20.0,
-     "price": 40.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/oceania-esim"
+     "url": "https://www.airalo.com/united-states-esim"
     },
     {
      "days": "3",
@@ -18308,103 +18168,103 @@
     },
     {
      "days": "3",
-     "region": "IT",
+     "region": "ES",
      "gb": 999,
-     "price": 10.0,
+     "price": 11.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
+     "url": "https://www.airalo.com/spain-esim"
     },
     {
      "days": "5",
-     "region": "IT",
+     "region": "ES",
      "gb": 999,
-     "price": 15.0,
+     "price": 17.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
+     "url": "https://www.airalo.com/spain-esim"
     },
     {
      "days": "7",
-     "region": "IT",
+     "region": "ES",
      "gb": 999,
-     "price": 20.0,
+     "price": 23.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
+     "url": "https://www.airalo.com/spain-esim"
     },
     {
      "days": "10",
-     "region": "IT",
+     "region": "ES",
      "gb": 999,
-     "price": 28.0,
+     "price": 32.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
+     "url": "https://www.airalo.com/spain-esim"
     },
     {
      "days": "15",
-     "region": "IT",
+     "region": "ES",
      "gb": 999,
-     "price": 39.0,
+     "price": 42.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
+     "url": "https://www.airalo.com/spain-esim"
     },
     {
      "days": "30",
-     "region": "IT",
+     "region": "ES",
      "gb": 999,
-     "price": 49.0,
+     "price": 59.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
+     "url": "https://www.airalo.com/spain-esim"
     },
     {
      "days": "3",
-     "region": "IT",
+     "region": "ES",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
+     "url": "https://www.airalo.com/spain-esim"
     },
     {
      "days": "7",
-     "region": "IT",
+     "region": "ES",
      "gb": 3.0,
-     "price": 6.0,
+     "price": 7.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
+     "url": "https://www.airalo.com/spain-esim"
     },
     {
      "days": "15",
-     "region": "IT",
+     "region": "ES",
+     "gb": 5.0,
+     "price": 9.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/spain-esim"
+    },
+    {
+     "days": "30",
+     "region": "ES",
      "gb": 5.0,
      "price": 10.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
-    },
-    {
-     "days": "30",
-     "region": "IT",
-     "gb": 10.0,
-     "price": 17.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/italy-esim"
+     "url": "https://www.airalo.com/spain-esim"
     },
     {
      "days": "3",
@@ -18490,7 +18350,7 @@
      "days": "15",
      "region": "DE",
      "gb": 5.0,
-     "price": 10.0,
+     "price": 11.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -18608,103 +18468,203 @@
     },
     {
      "days": "3",
-     "region": "PT",
+     "region": "TR",
      "gb": 999,
-     "price": 11.5,
+     "price": 10.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
+     "url": "https://www.airalo.com/turkey-esim"
     },
     {
      "days": "5",
-     "region": "PT",
+     "region": "TR",
      "gb": 999,
-     "price": 19.0,
+     "price": 15.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
+     "url": "https://www.airalo.com/turkey-esim"
     },
     {
      "days": "7",
-     "region": "PT",
+     "region": "TR",
      "gb": 999,
-     "price": 27.0,
+     "price": 21.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
+     "url": "https://www.airalo.com/turkey-esim"
     },
     {
      "days": "10",
-     "region": "PT",
+     "region": "TR",
      "gb": 999,
-     "price": 34.5,
+     "price": 30.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
+     "url": "https://www.airalo.com/turkey-esim"
     },
     {
      "days": "15",
-     "region": "PT",
+     "region": "TR",
      "gb": 999,
-     "price": 48.0,
+     "price": 39.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
+     "url": "https://www.airalo.com/turkey-esim"
     },
     {
      "days": "30",
-     "region": "PT",
+     "region": "TR",
      "gb": 999,
-     "price": 69.0,
+     "price": 59.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
+     "url": "https://www.airalo.com/turkey-esim"
     },
     {
      "days": "3",
-     "region": "PT",
+     "region": "TR",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
+     "url": "https://www.airalo.com/turkey-esim"
     },
     {
      "days": "7",
-     "region": "PT",
+     "region": "TR",
      "gb": 3.0,
-     "price": 6.5,
+     "price": 6.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
+     "url": "https://www.airalo.com/turkey-esim"
     },
     {
      "days": "15",
-     "region": "PT",
-     "gb": 5.0,
-     "price": 8.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
-    },
-    {
-     "days": "30",
-     "region": "PT",
+     "region": "TR",
      "gb": 5.0,
      "price": 9.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/portugal-esim"
+     "url": "https://www.airalo.com/turkey-esim"
+    },
+    {
+     "days": "30",
+     "region": "TR",
+     "gb": 10.0,
+     "price": 15.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/turkey-esim"
+    },
+    {
+     "days": "3",
+     "region": "NL",
+     "gb": 999,
+     "price": 10.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
+    },
+    {
+     "days": "5",
+     "region": "NL",
+     "gb": 999,
+     "price": 15.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
+    },
+    {
+     "days": "7",
+     "region": "NL",
+     "gb": 999,
+     "price": 21.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
+    },
+    {
+     "days": "10",
+     "region": "NL",
+     "gb": 999,
+     "price": 30.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
+    },
+    {
+     "days": "15",
+     "region": "NL",
+     "gb": 999,
+     "price": 39.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
+    },
+    {
+     "days": "30",
+     "region": "NL",
+     "gb": 999,
+     "price": 49.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
+    },
+    {
+     "days": "3",
+     "region": "NL",
+     "gb": 1.0,
+     "price": 4.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
+    },
+    {
+     "days": "7",
+     "region": "NL",
+     "gb": 3.0,
+     "price": 7.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
+    },
+    {
+     "days": "15",
+     "region": "NL",
+     "gb": 5.0,
+     "price": 10.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
+    },
+    {
+     "days": "30",
+     "region": "NL",
+     "gb": 10.0,
+     "price": 17.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/netherlands-esim"
     },
     {
      "days": "3",
@@ -18808,203 +18768,103 @@
     },
     {
      "days": "3",
-     "region": "AT",
+     "region": "HR",
      "gb": 999,
-     "price": 11.0,
+     "price": 9.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "5",
-     "region": "AT",
-     "gb": 999,
-     "price": 18.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
-    },
-    {
-     "days": "7",
-     "region": "AT",
-     "gb": 999,
-     "price": 26.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
-    },
-    {
-     "days": "10",
-     "region": "AT",
-     "gb": 999,
-     "price": 34.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
-    },
-    {
-     "days": "15",
-     "region": "AT",
-     "gb": 999,
-     "price": 45.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
-    },
-    {
-     "days": "30",
-     "region": "AT",
-     "gb": 999,
-     "price": 60.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
-    },
-    {
-     "days": "3",
-     "region": "AT",
-     "gb": 1.0,
-     "price": 4.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
-    },
-    {
-     "days": "7",
-     "region": "AT",
-     "gb": 3.0,
-     "price": 6.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
-    },
-    {
-     "days": "15",
-     "region": "AT",
-     "gb": 5.0,
-     "price": 7.5,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
-    },
-    {
-     "days": "30",
-     "region": "AT",
-     "gb": 5.0,
-     "price": 8.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/austria-esim"
-    },
-    {
-     "days": "3",
-     "region": "CY",
-     "gb": 999,
-     "price": 11.5,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
-    },
-    {
-     "days": "5",
-     "region": "CY",
+     "region": "HR",
      "gb": 999,
      "price": 18.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "7",
-     "region": "CY",
+     "region": "HR",
      "gb": 999,
-     "price": 26.5,
+     "price": 24.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "10",
-     "region": "CY",
+     "region": "HR",
      "gb": 999,
-     "price": 34.5,
+     "price": 28.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "15",
-     "region": "CY",
+     "region": "HR",
      "gb": 999,
-     "price": 48.5,
+     "price": 38.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "30",
-     "region": "CY",
+     "region": "HR",
      "gb": 999,
-     "price": 68.5,
+     "price": 58.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "3",
-     "region": "CY",
+     "region": "HR",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "7",
-     "region": "CY",
+     "region": "HR",
      "gb": 3.0,
      "price": 7.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "15",
-     "region": "CY",
+     "region": "HR",
      "gb": 5.0,
-     "price": 9.0,
+     "price": 10.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "30",
-     "region": "CY",
+     "region": "HR",
      "gb": 5.0,
-     "price": 9.5,
+     "price": 10.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/cyprus-esim"
+     "url": "https://www.airalo.com/croatia-esim"
     },
     {
      "days": "3",
@@ -19108,103 +18968,103 @@
     },
     {
      "days": "3",
-     "region": "PL",
+     "region": "HU",
      "gb": 999,
      "price": 11.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
+     "url": "https://www.airalo.com/hungary-esim"
     },
     {
      "days": "5",
-     "region": "PL",
+     "region": "HU",
      "gb": 999,
      "price": 18.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
+     "url": "https://www.airalo.com/hungary-esim"
     },
     {
      "days": "7",
-     "region": "PL",
+     "region": "HU",
      "gb": 999,
      "price": 27.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
+     "url": "https://www.airalo.com/hungary-esim"
     },
     {
      "days": "10",
-     "region": "PL",
+     "region": "HU",
      "gb": 999,
      "price": 34.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
+     "url": "https://www.airalo.com/hungary-esim"
     },
     {
      "days": "15",
-     "region": "PL",
+     "region": "HU",
      "gb": 999,
      "price": 48.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
+     "url": "https://www.airalo.com/hungary-esim"
     },
     {
      "days": "30",
-     "region": "PL",
+     "region": "HU",
      "gb": 999,
      "price": 69.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
+     "url": "https://www.airalo.com/hungary-esim"
     },
     {
      "days": "3",
-     "region": "PL",
+     "region": "HU",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
+     "url": "https://www.airalo.com/hungary-esim"
     },
     {
      "days": "7",
-     "region": "PL",
+     "region": "HU",
      "gb": 3.0,
-     "price": 6.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
-    },
-    {
-     "days": "15",
-     "region": "PL",
-     "gb": 5.0,
      "price": 8.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
+     "url": "https://www.airalo.com/hungary-esim"
     },
     {
-     "days": "30",
-     "region": "PL",
+     "days": "15",
+     "region": "HU",
      "gb": 5.0,
-     "price": 8.5,
+     "price": 11.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/poland-esim"
+     "url": "https://www.airalo.com/hungary-esim"
+    },
+    {
+     "days": "30",
+     "region": "HU",
+     "gb": 5.0,
+     "price": 12.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/hungary-esim"
     },
     {
      "days": "3",
@@ -19308,103 +19168,103 @@
     },
     {
      "days": "3",
-     "region": "KR",
+     "region": "JP",
      "gb": 999,
-     "price": 11.0,
+     "price": 10.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "5",
-     "region": "KR",
+     "region": "JP",
      "gb": 999,
-     "price": 17.0,
+     "price": 15.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "7",
-     "region": "KR",
+     "region": "JP",
      "gb": 999,
-     "price": 22.0,
+     "price": 20.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "10",
-     "region": "KR",
+     "region": "JP",
      "gb": 999,
-     "price": 29.0,
+     "price": 27.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "15",
-     "region": "KR",
+     "region": "JP",
      "gb": 999,
-     "price": 42.0,
+     "price": 38.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "30",
-     "region": "KR",
+     "region": "JP",
      "gb": 999,
-     "price": 59.0,
+     "price": 60.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "3",
-     "region": "KR",
+     "region": "JP",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "7",
-     "region": "KR",
+     "region": "JP",
      "gb": 3.0,
      "price": 7.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "15",
-     "region": "KR",
+     "region": "JP",
      "gb": 5.0,
      "price": 10.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "30",
-     "region": "KR",
+     "region": "JP",
      "gb": 10.0,
-     "price": 19.0,
+     "price": 18.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/south-korea-esim"
+     "url": "https://www.airalo.com/japan-esim"
     },
     {
      "days": "3",
@@ -19508,103 +19368,203 @@
     },
     {
      "days": "3",
-     "region": "VN",
+     "region": "IN",
      "gb": 999,
-     "price": 10.0,
+     "price": 15.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
+     "url": "https://www.airalo.com/india-esim"
     },
     {
      "days": "5",
-     "region": "VN",
-     "gb": 999,
-     "price": 18.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
-    },
-    {
-     "days": "7",
-     "region": "VN",
+     "region": "IN",
      "gb": 999,
      "price": 22.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
+     "url": "https://www.airalo.com/india-esim"
+    },
+    {
+     "days": "7",
+     "region": "IN",
+     "gb": 999,
+     "price": 30.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/india-esim"
     },
     {
      "days": "10",
-     "region": "VN",
+     "region": "IN",
      "gb": 999,
-     "price": 27.0,
+     "price": 37.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
+     "url": "https://www.airalo.com/india-esim"
     },
     {
      "days": "15",
-     "region": "VN",
+     "region": "IN",
      "gb": 999,
-     "price": 39.0,
+     "price": 49.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
+     "url": "https://www.airalo.com/india-esim"
     },
     {
      "days": "30",
-     "region": "VN",
+     "region": "IN",
      "gb": 999,
-     "price": 59.0,
+     "price": 69.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
+     "url": "https://www.airalo.com/india-esim"
     },
     {
      "days": "3",
-     "region": "VN",
+     "region": "IN",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
+     "url": "https://www.airalo.com/india-esim"
     },
     {
      "days": "7",
-     "region": "VN",
+     "region": "IN",
      "gb": 3.0,
-     "price": 8.0,
+     "price": 9.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
+     "url": "https://www.airalo.com/india-esim"
     },
     {
      "days": "15",
-     "region": "VN",
+     "region": "IN",
      "gb": 5.0,
-     "price": 10.0,
+     "price": 12.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
+     "url": "https://www.airalo.com/india-esim"
     },
     {
      "days": "30",
-     "region": "VN",
+     "region": "IN",
      "gb": 10.0,
-     "price": 18.0,
+     "price": 20.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/vietnam-esim"
+     "url": "https://www.airalo.com/india-esim"
+    },
+    {
+     "days": "3",
+     "region": "ID",
+     "gb": 999,
+     "price": 10.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+     "days": "5",
+     "region": "ID",
+     "gb": 999,
+     "price": 16.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+     "days": "7",
+     "region": "ID",
+     "gb": 999,
+     "price": 22.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+     "days": "10",
+     "region": "ID",
+     "gb": 999,
+     "price": 28.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+     "days": "15",
+     "region": "ID",
+     "gb": 999,
+     "price": 39.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+     "days": "30",
+     "region": "ID",
+     "gb": 999,
+     "price": 59.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+     "days": "3",
+     "region": "ID",
+     "gb": 1.0,
+     "price": 4.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+     "days": "7",
+     "region": "ID",
+     "gb": 3.0,
+     "price": 7.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+     "days": "15",
+     "region": "ID",
+     "gb": 5.0,
+     "price": 11.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
+    },
+    {
+     "days": "30",
+     "region": "ID",
+     "gb": 10.0,
+     "price": 19.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/indonesia-esim"
     },
     {
      "days": "3",
@@ -19708,103 +19668,103 @@
     },
     {
      "days": "3",
-     "region": "MY",
+     "region": "AE",
      "gb": 999,
-     "price": 10.0,
+     "price": 12.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "5",
-     "region": "MY",
+     "region": "AE",
      "gb": 999,
-     "price": 15.0,
+     "price": 19.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "7",
-     "region": "MY",
+     "region": "AE",
      "gb": 999,
-     "price": 21.0,
+     "price": 27.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "10",
-     "region": "MY",
+     "region": "AE",
      "gb": 999,
-     "price": 27.0,
+     "price": 35.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "15",
-     "region": "MY",
+     "region": "AE",
      "gb": 999,
-     "price": 39.0,
+     "price": 49.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "30",
-     "region": "MY",
+     "region": "AE",
      "gb": 999,
-     "price": 59.0,
+     "price": 72.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "3",
-     "region": "MY",
+     "region": "AE",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "7",
-     "region": "MY",
+     "region": "AE",
      "gb": 3.0,
-     "price": 7.0,
+     "price": 9.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "15",
-     "region": "MY",
+     "region": "AE",
      "gb": 5.0,
-     "price": 10.0,
+     "price": 11.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "30",
-     "region": "MY",
-     "gb": 10.0,
-     "price": 18.0,
+     "region": "AE",
+     "gb": 5.0,
+     "price": 12.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/malaysia-esim"
+     "url": "https://www.airalo.com/united-arab-emirates-esim"
     },
     {
      "days": "3",
@@ -19908,203 +19868,103 @@
     },
     {
      "days": "3",
-     "region": "MA",
+     "region": "MX",
      "gb": 999,
-     "price": 12.0,
+     "price": 10.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "5",
-     "region": "MA",
+     "region": "MX",
      "gb": 999,
-     "price": 18.0,
+     "price": 17.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "7",
-     "region": "MA",
+     "region": "MX",
      "gb": 999,
-     "price": 25.0,
+     "price": 23.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "10",
-     "region": "MA",
+     "region": "MX",
      "gb": 999,
-     "price": 34.0,
+     "price": 31.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "15",
-     "region": "MA",
+     "region": "MX",
      "gb": 999,
-     "price": 45.0,
+     "price": 40.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "30",
-     "region": "MA",
+     "region": "MX",
      "gb": 999,
-     "price": 69.0,
+     "price": 59.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "3",
-     "region": "MA",
+     "region": "MX",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "7",
-     "region": "MA",
-     "gb": 3.0,
-     "price": 8.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
-    },
-    {
-     "days": "15",
-     "region": "MA",
-     "gb": 5.0,
-     "price": 16.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
-    },
-    {
-     "days": "30",
-     "region": "MA",
-     "gb": 10.0,
-     "price": 26.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/morocco-esim"
-    },
-    {
-     "days": "3",
-     "region": "CA",
-     "gb": 999,
-     "price": 17.61,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
-    },
-    {
-     "days": "5",
-     "region": "CA",
-     "gb": 999,
-     "price": 23.24,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
-    },
-    {
-     "days": "7",
-     "region": "CA",
-     "gb": 999,
-     "price": 28.87,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
-    },
-    {
-     "days": "10",
-     "region": "CA",
-     "gb": 999,
-     "price": 33.8,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
-    },
-    {
-     "days": "15",
-     "region": "CA",
-     "gb": 999,
-     "price": 44.01,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
-    },
-    {
-     "days": "30",
-     "region": "CA",
-     "gb": 999,
-     "price": 80.99,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
-    },
-    {
-     "days": "3",
-     "region": "CA",
-     "gb": 1.0,
-     "price": 7.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
-    },
-    {
-     "days": "7",
-     "region": "CA",
+     "region": "MX",
      "gb": 3.0,
      "price": 9.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "15",
-     "region": "CA",
+     "region": "MX",
      "gb": 5.0,
-     "price": 15.0,
+     "price": 12.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "30",
-     "region": "CA",
-     "gb": 5.0,
+     "region": "MX",
+     "gb": 10.0,
      "price": 18.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/canada-esim"
+     "url": "https://www.airalo.com/mexico-esim"
     },
     {
      "days": "3",
@@ -20208,103 +20068,83 @@
     },
     {
      "days": "3",
-     "region": "AU",
+     "region": "AR",
      "gb": 999,
-     "price": 10.0,
+     "price": 19.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
+     "url": "https://www.airalo.com/argentina-esim"
     },
     {
      "days": "5",
-     "region": "AU",
+     "region": "AR",
      "gb": 999,
-     "price": 15.0,
+     "price": 27.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
+     "url": "https://www.airalo.com/argentina-esim"
     },
     {
      "days": "7",
-     "region": "AU",
+     "region": "AR",
      "gb": 999,
-     "price": 20.0,
+     "price": 34.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
+     "url": "https://www.airalo.com/argentina-esim"
     },
     {
      "days": "10",
-     "region": "AU",
+     "region": "AR",
      "gb": 999,
-     "price": 27.0,
+     "price": 38.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
-    },
-    {
-     "days": "15",
-     "region": "AU",
-     "gb": 999,
-     "price": 39.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
-    },
-    {
-     "days": "30",
-     "region": "AU",
-     "gb": 999,
-     "price": 59.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
+     "url": "https://www.airalo.com/argentina-esim"
     },
     {
      "days": "3",
-     "region": "AU",
+     "region": "AR",
      "gb": 1.0,
-     "price": 4.0,
+     "price": 5.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
+     "url": "https://www.airalo.com/argentina-esim"
     },
     {
      "days": "7",
-     "region": "AU",
+     "region": "AR",
      "gb": 3.0,
-     "price": 8.0,
+     "price": 10.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
+     "url": "https://www.airalo.com/argentina-esim"
     },
     {
      "days": "15",
-     "region": "AU",
+     "region": "AR",
      "gb": 5.0,
-     "price": 11.0,
+     "price": 16.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
+     "url": "https://www.airalo.com/argentina-esim"
     },
     {
      "days": "30",
-     "region": "AU",
-     "gb": 10.0,
-     "price": 18.0,
+     "region": "AR",
+     "gb": 5.0,
+     "price": 17.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/australia-esim"
+     "url": "https://www.airalo.com/argentina-esim"
     },
     {
      "days": "3",
@@ -20408,103 +20248,103 @@
     },
     {
      "days": "3",
-     "region": "NO",
+     "region": "SE",
      "gb": 999,
      "price": 11.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
+     "url": "https://www.airalo.com/sweden-esim"
     },
     {
      "days": "5",
-     "region": "NO",
+     "region": "SE",
      "gb": 999,
-     "price": 18.5,
+     "price": 19.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
+     "url": "https://www.airalo.com/sweden-esim"
     },
     {
      "days": "7",
-     "region": "NO",
+     "region": "SE",
      "gb": 999,
      "price": 27.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
+     "url": "https://www.airalo.com/sweden-esim"
     },
     {
      "days": "10",
-     "region": "NO",
+     "region": "SE",
      "gb": 999,
      "price": 34.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
+     "url": "https://www.airalo.com/sweden-esim"
     },
     {
      "days": "15",
-     "region": "NO",
+     "region": "SE",
      "gb": 999,
-     "price": 48.0,
+     "price": 49.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
+     "url": "https://www.airalo.com/sweden-esim"
     },
     {
      "days": "30",
-     "region": "NO",
+     "region": "SE",
      "gb": 999,
      "price": 69.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
+     "url": "https://www.airalo.com/sweden-esim"
     },
     {
      "days": "3",
-     "region": "NO",
+     "region": "SE",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
+     "url": "https://www.airalo.com/sweden-esim"
     },
     {
      "days": "7",
-     "region": "NO",
+     "region": "SE",
      "gb": 3.0,
-     "price": 7.5,
+     "price": 7.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
+     "url": "https://www.airalo.com/sweden-esim"
     },
     {
      "days": "15",
-     "region": "NO",
+     "region": "SE",
+     "gb": 5.0,
+     "price": 9.5,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/sweden-esim"
+    },
+    {
+     "days": "30",
+     "region": "SE",
      "gb": 5.0,
      "price": 10.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
-    },
-    {
-     "days": "30",
-     "region": "NO",
-     "gb": 5.0,
-     "price": 10.5,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/norway-esim"
+     "url": "https://www.airalo.com/sweden-esim"
     },
     {
      "days": "3",
@@ -20608,103 +20448,203 @@
     },
     {
      "days": "3",
-     "region": "IE",
+     "region": "FI",
      "gb": 999,
      "price": 11.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
     },
     {
      "days": "5",
-     "region": "IE",
+     "region": "FI",
      "gb": 999,
-     "price": 19.0,
+     "price": 18.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
     },
     {
      "days": "7",
-     "region": "IE",
+     "region": "FI",
      "gb": 999,
      "price": 27.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
     },
     {
      "days": "10",
-     "region": "IE",
+     "region": "FI",
      "gb": 999,
      "price": 34.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
     },
     {
      "days": "15",
-     "region": "IE",
+     "region": "FI",
      "gb": 999,
-     "price": 48.5,
+     "price": 48.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
     },
     {
      "days": "30",
-     "region": "IE",
+     "region": "FI",
      "gb": 999,
-     "price": 71.0,
+     "price": 69.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
     },
     {
      "days": "3",
-     "region": "IE",
+     "region": "FI",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
     },
     {
      "days": "7",
-     "region": "IE",
+     "region": "FI",
      "gb": 3.0,
-     "price": 7.5,
+     "price": 6.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
     },
     {
      "days": "15",
-     "region": "IE",
+     "region": "FI",
      "gb": 5.0,
-     "price": 10.5,
+     "price": 9.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
     },
     {
      "days": "30",
-     "region": "IE",
+     "region": "FI",
      "gb": 5.0,
-     "price": 11.0,
+     "price": 10.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/ireland-esim"
+     "url": "https://www.airalo.com/finland-esim"
+    },
+    {
+     "days": "3",
+     "region": "BE",
+     "gb": 999,
+     "price": 9.5,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
+    },
+    {
+     "days": "5",
+     "region": "BE",
+     "gb": 999,
+     "price": 15.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
+    },
+    {
+     "days": "7",
+     "region": "BE",
+     "gb": 999,
+     "price": 21.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
+    },
+    {
+     "days": "10",
+     "region": "BE",
+     "gb": 999,
+     "price": 29.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
+    },
+    {
+     "days": "15",
+     "region": "BE",
+     "gb": 999,
+     "price": 42.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
+    },
+    {
+     "days": "30",
+     "region": "BE",
+     "gb": 999,
+     "price": 71.5,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
+    },
+    {
+     "days": "3",
+     "region": "BE",
+     "gb": 1.0,
+     "price": 4.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
+    },
+    {
+     "days": "7",
+     "region": "BE",
+     "gb": 3.0,
+     "price": 6.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
+    },
+    {
+     "days": "15",
+     "region": "BE",
+     "gb": 5.0,
+     "price": 8.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
+    },
+    {
+     "days": "30",
+     "region": "BE",
+     "gb": 5.0,
+     "price": 8.5,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/belgium-esim"
     },
     {
      "days": "3",
@@ -20808,203 +20748,103 @@
     },
     {
      "days": "3",
-     "region": "BG",
+     "region": "RO",
      "gb": 999,
      "price": 11.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
+     "url": "https://www.airalo.com/romania-esim"
     },
     {
      "days": "5",
-     "region": "BG",
+     "region": "RO",
      "gb": 999,
      "price": 18.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
+     "url": "https://www.airalo.com/romania-esim"
     },
     {
      "days": "7",
-     "region": "BG",
-     "gb": 999,
-     "price": 26.5,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
-    },
-    {
-     "days": "10",
-     "region": "BG",
-     "gb": 999,
-     "price": 34.5,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
-    },
-    {
-     "days": "15",
-     "region": "BG",
-     "gb": 999,
-     "price": 48.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
-    },
-    {
-     "days": "30",
-     "region": "BG",
-     "gb": 999,
-     "price": 71.0,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
-    },
-    {
-     "days": "3",
-     "region": "BG",
-     "gb": 1.0,
-     "price": 4.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
-    },
-    {
-     "days": "7",
-     "region": "BG",
-     "gb": 3.0,
-     "price": 5.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
-    },
-    {
-     "days": "15",
-     "region": "BG",
-     "gb": 5.0,
-     "price": 6.5,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
-    },
-    {
-     "days": "30",
-     "region": "BG",
-     "gb": 5.0,
-     "price": 7.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/bulgaria-esim"
-    },
-    {
-     "days": "3",
-     "region": "SK",
-     "gb": 999,
-     "price": 11.5,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
-    },
-    {
-     "days": "5",
-     "region": "SK",
-     "gb": 999,
-     "price": 18.5,
-     "currency": "USD",
-     "perks": "ללא הגבלה",
-     "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
-    },
-    {
-     "days": "7",
-     "region": "SK",
+     "region": "RO",
      "gb": 999,
      "price": 27.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
+     "url": "https://www.airalo.com/romania-esim"
     },
     {
      "days": "10",
-     "region": "SK",
+     "region": "RO",
      "gb": 999,
      "price": 34.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
+     "url": "https://www.airalo.com/romania-esim"
     },
     {
      "days": "15",
-     "region": "SK",
+     "region": "RO",
      "gb": 999,
      "price": 48.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
+     "url": "https://www.airalo.com/romania-esim"
     },
     {
      "days": "30",
-     "region": "SK",
+     "region": "RO",
      "gb": 999,
      "price": 69.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
+     "url": "https://www.airalo.com/romania-esim"
     },
     {
      "days": "3",
-     "region": "SK",
+     "region": "RO",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
+     "url": "https://www.airalo.com/romania-esim"
     },
     {
      "days": "7",
-     "region": "SK",
+     "region": "RO",
      "gb": 3.0,
-     "price": 7.5,
+     "price": 8.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
+     "url": "https://www.airalo.com/romania-esim"
     },
     {
      "days": "15",
-     "region": "SK",
-     "gb": 5.0,
-     "price": 10.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
-    },
-    {
-     "days": "30",
-     "region": "SK",
+     "region": "RO",
      "gb": 5.0,
      "price": 10.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/slovakia-esim"
+     "url": "https://www.airalo.com/romania-esim"
+    },
+    {
+     "days": "30",
+     "region": "RO",
+     "gb": 5.0,
+     "price": 11.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/romania-esim"
     },
     {
      "days": "3",
@@ -21108,103 +20948,103 @@
     },
     {
      "days": "3",
-     "region": "LV",
+     "region": "EE",
      "gb": 999,
      "price": 11.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
+     "url": "https://www.airalo.com/estonia-esim"
     },
     {
      "days": "5",
-     "region": "LV",
+     "region": "EE",
      "gb": 999,
      "price": 18.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
+     "url": "https://www.airalo.com/estonia-esim"
     },
     {
      "days": "7",
-     "region": "LV",
+     "region": "EE",
      "gb": 999,
-     "price": 27.0,
+     "price": 26.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
+     "url": "https://www.airalo.com/estonia-esim"
     },
     {
      "days": "10",
-     "region": "LV",
+     "region": "EE",
      "gb": 999,
-     "price": 35.0,
+     "price": 34.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
+     "url": "https://www.airalo.com/estonia-esim"
     },
     {
      "days": "15",
-     "region": "LV",
+     "region": "EE",
      "gb": 999,
      "price": 48.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
+     "url": "https://www.airalo.com/estonia-esim"
     },
     {
      "days": "30",
-     "region": "LV",
+     "region": "EE",
      "gb": 999,
      "price": 69.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
+     "url": "https://www.airalo.com/estonia-esim"
     },
     {
      "days": "3",
-     "region": "LV",
+     "region": "EE",
      "gb": 1.0,
      "price": 4.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
+     "url": "https://www.airalo.com/estonia-esim"
     },
     {
      "days": "7",
-     "region": "LV",
+     "region": "EE",
      "gb": 3.0,
-     "price": 8.0,
+     "price": 7.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
+     "url": "https://www.airalo.com/estonia-esim"
     },
     {
      "days": "15",
-     "region": "LV",
+     "region": "EE",
+     "gb": 5.0,
+     "price": 10.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/estonia-esim"
+    },
+    {
+     "days": "30",
+     "region": "EE",
      "gb": 5.0,
      "price": 10.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
-    },
-    {
-     "days": "30",
-     "region": "LV",
-     "gb": 5.0,
-     "price": 11.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/latvia-esim"
+     "url": "https://www.airalo.com/estonia-esim"
     },
     {
      "days": "3",
@@ -21308,103 +21148,103 @@
     },
     {
      "days": "3",
-     "region": "AL",
+     "region": "MT",
      "gb": 999,
-     "price": 19.5,
+     "price": 11.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "5",
-     "region": "AL",
+     "region": "MT",
      "gb": 999,
-     "price": 25.5,
+     "price": 18.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "7",
-     "region": "AL",
+     "region": "MT",
      "gb": 999,
-     "price": 35.5,
+     "price": 27.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "10",
-     "region": "AL",
+     "region": "MT",
      "gb": 999,
-     "price": 38.5,
+     "price": 34.5,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "15",
-     "region": "AL",
+     "region": "MT",
      "gb": 999,
-     "price": 57.5,
+     "price": 49.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "30",
-     "region": "AL",
+     "region": "MT",
      "gb": 999,
-     "price": 98.0,
+     "price": 69.0,
      "currency": "USD",
      "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "3",
-     "region": "AL",
+     "region": "MT",
      "gb": 1.0,
-     "price": 4.0,
+     "price": 4.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "7",
-     "region": "AL",
+     "region": "MT",
      "gb": 3.0,
      "price": 9.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "15",
-     "region": "AL",
+     "region": "MT",
      "gb": 5.0,
      "price": 12.5,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "30",
-     "region": "AL",
+     "region": "MT",
      "gb": 5.0,
      "price": 13.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/albania-esim"
+     "url": "https://www.airalo.com/malta-esim"
     },
     {
      "days": "3",
@@ -21508,43 +21348,203 @@
     },
     {
      "days": "3",
-     "region": "GE",
-     "gb": 1.0,
-     "price": 4.5,
+     "region": "ME",
+     "gb": 999,
+     "price": 18.5,
      "currency": "USD",
-     "perks": "",
+     "perks": "ללא הגבלה",
      "notes": "",
-     "url": "https://www.airalo.com/georgia-esim"
+     "url": "https://www.airalo.com/montenegro-esim"
+    },
+    {
+     "days": "5",
+     "region": "ME",
+     "gb": 999,
+     "price": 27.5,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/montenegro-esim"
     },
     {
      "days": "7",
-     "region": "GE",
+     "region": "ME",
+     "gb": 999,
+     "price": 33.5,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/montenegro-esim"
+    },
+    {
+     "days": "10",
+     "region": "ME",
+     "gb": 999,
+     "price": 37.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/montenegro-esim"
+    },
+    {
+     "days": "15",
+     "region": "ME",
+     "gb": 999,
+     "price": 49.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/montenegro-esim"
+    },
+    {
+     "days": "30",
+     "region": "ME",
+     "gb": 999,
+     "price": 89.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/montenegro-esim"
+    },
+    {
+     "days": "3",
+     "region": "ME",
+     "gb": 1.0,
+     "price": 4.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/montenegro-esim"
+    },
+    {
+     "days": "7",
+     "region": "ME",
      "gb": 3.0,
+     "price": 9.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/montenegro-esim"
+    },
+    {
+     "days": "15",
+     "region": "ME",
+     "gb": 5.0,
+     "price": 12.5,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/montenegro-esim"
+    },
+    {
+     "days": "30",
+     "region": "ME",
+     "gb": 5.0,
+     "price": 13.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/montenegro-esim"
+    },
+    {
+     "days": "3",
+     "region": "PH",
+     "gb": 999,
+     "price": 10.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/philippines-esim"
+    },
+    {
+     "days": "5",
+     "region": "PH",
+     "gb": 999,
+     "price": 15.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/philippines-esim"
+    },
+    {
+     "days": "7",
+     "region": "PH",
+     "gb": 999,
+     "price": 21.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/philippines-esim"
+    },
+    {
+     "days": "10",
+     "region": "PH",
+     "gb": 999,
+     "price": 27.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/philippines-esim"
+    },
+    {
+     "days": "15",
+     "region": "PH",
+     "gb": 999,
+     "price": 39.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/philippines-esim"
+    },
+    {
+     "days": "30",
+     "region": "PH",
+     "gb": 999,
+     "price": 59.0,
+     "currency": "USD",
+     "perks": "ללא הגבלה",
+     "notes": "",
+     "url": "https://www.airalo.com/philippines-esim"
+    },
+    {
+     "days": "3",
+     "region": "PH",
+     "gb": 1.0,
+     "price": 4.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/philippines-esim"
+    },
+    {
+     "days": "7",
+     "region": "PH",
+     "gb": 3.0,
+     "price": 8.0,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airalo.com/philippines-esim"
+    },
+    {
+     "days": "15",
+     "region": "PH",
+     "gb": 5.0,
      "price": 11.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/georgia-esim"
-    },
-    {
-     "days": "15",
-     "region": "GE",
-     "gb": 5.0,
-     "price": 16.0,
-     "currency": "USD",
-     "perks": "",
-     "notes": "",
-     "url": "https://www.airalo.com/georgia-esim"
+     "url": "https://www.airalo.com/philippines-esim"
     },
     {
      "days": "30",
-     "region": "GE",
-     "gb": 5.0,
-     "price": 17.0,
+     "region": "PH",
+     "gb": 10.0,
+     "price": 18.0,
      "currency": "USD",
      "perks": "",
      "notes": "",
-     "url": "https://www.airalo.com/georgia-esim"
+     "url": "https://www.airalo.com/philippines-esim"
     },
     {
      "days": "3",
@@ -22550,7 +22550,7 @@
   },
   "WeSIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-29T12:56Z",
+   "fetchedAt": "2026-12-30T12:07Z",
    "error": null,
    "plans": [
     {
@@ -31967,7 +31967,7 @@
   },
   "Harel Multi-Travel": {
    "status": "ok",
-   "fetchedAt": "2026-12-29T12:56Z",
+   "fetchedAt": "2026-12-30T12:07Z",
    "error": null,
    "plans": [
     {
@@ -32084,14 +32084,14 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-30T00:31Z",
+   "fetchedAt": "2026-12-30T12:07Z",
    "error": null,
    "plans": [
     {
      "days": "7",
      "region": "europe",
      "gb": 1.0,
-     "price": 2.29,
+     "price": 2.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32111,7 +32111,7 @@
      "days": "30",
      "region": "europe",
      "gb": 4.0,
-     "price": 3.99,
+     "price": 3.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32121,7 +32121,7 @@
      "days": "30",
      "region": "europe",
      "gb": 7.0,
-     "price": 5.99,
+     "price": 5.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32131,7 +32131,7 @@
      "days": "30",
      "region": "europe",
      "gb": 12.0,
-     "price": 9.99,
+     "price": 9.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32141,7 +32141,7 @@
      "days": "30",
      "region": "europe",
      "gb": 20.0,
-     "price": 14.49,
+     "price": 13.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32151,7 +32151,17 @@
      "days": "30",
      "region": "europe",
      "gb": 50.0,
-     "price": 25.99,
+     "price": 16.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/europe"
+    },
+    {
+     "days": "30",
+     "region": "europe",
+     "gb": 100.0,
+     "price": 26.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32164,16 +32174,6 @@
      "price": 26.99,
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
-     "notes": "",
-     "url": "https://www.airhubapp.com/esim/europe"
-    },
-    {
-     "days": "30",
-     "region": "europe",
-     "gb": 100.0,
-     "price": 34.9,
-     "currency": "USD",
-     "perks": "",
      "notes": "",
      "url": "https://www.airhubapp.com/esim/europe"
     },
@@ -32201,7 +32201,7 @@
      "days": "30",
      "region": "europe",
      "gb": 300.0,
-     "price": 42.9,
+     "price": 40.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -32211,7 +32211,7 @@
      "days": "30",
      "region": "europe",
      "gb": 999,
-     "price": 45.9,
+     "price": 42.9,
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
      "notes": "",
@@ -42170,6 +42170,16 @@
     {
      "days": "30",
      "region": "asia",
+     "gb": 23.0,
+     "price": 38.5,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/asia-pacific"
+    },
+    {
+     "days": "30",
+     "region": "asia",
      "gb": 12.0,
      "price": 44.5,
      "currency": "USD",
@@ -42198,12 +42208,32 @@
      "url": "https://www.airhubapp.com/esim/asia-pacific"
     },
     {
+     "days": "30",
+     "region": "asia",
+     "gb": 33.0,
+     "price": 54.5,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/asia-pacific"
+    },
+    {
      "days": "15",
      "region": "asia",
      "gb": 999,
      "price": 56.0,
      "currency": "USD",
      "perks": "ללא הגבלה (מהירות 5G, בכפוף לשימוש הוגן)",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/asia-pacific"
+    },
+    {
+     "days": "30",
+     "region": "asia",
+     "gb": 50.0,
+     "price": 68.0,
+     "currency": "USD",
+     "perks": "",
      "notes": "",
      "url": "https://www.airhubapp.com/esim/asia-pacific"
     },
@@ -42681,7 +42711,7 @@
   },
   "Voye Global": {
    "status": "ok",
-   "fetchedAt": "2026-12-29T12:56Z",
+   "fetchedAt": "2026-12-30T12:07Z",
    "error": null,
    "plans": [
     {
@@ -56498,7 +56528,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-30T00:31Z",
+   "fetchedAt": "2026-12-30T12:07Z",
    "error": null,
    "plans": [
     {
@@ -66415,7 +66445,7 @@
   },
   "Yesim": {
    "status": "ok",
-   "fetchedAt": "2026-12-29T12:56Z",
+   "fetchedAt": "2026-12-30T12:07Z",
    "error": null,
    "plans": [
     {
@@ -97389,7 +97419,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-30T00:31Z",
+   "fetchedAt": "2026-12-30T12:07Z",
    "error": null,
    "plans": [
     {
@@ -111162,5 +111192,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-30T00:31Z"
+ "updatedAt": "2026-12-30T12:07Z"
 }
