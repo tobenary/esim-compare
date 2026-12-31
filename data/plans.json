@@ -26,7 +26,7 @@
   },
   "BNESIM": {
    "status": "ok",
-   "fetchedAt": "2026-12-30T16:00Z",
+   "fetchedAt": "2026-12-31T10:40Z",
    "error": null,
    "plans": [
     {
@@ -32084,7 +32084,7 @@
   },
   "AirHub": {
    "status": "ok",
-   "fetchedAt": "2026-12-30T16:00Z",
+   "fetchedAt": "2026-12-31T10:40Z",
    "error": null,
    "plans": [
     {
@@ -33138,6 +33138,26 @@
      "url": "https://www.airhubapp.com/esim/indonesia"
     },
     {
+     "days": "15",
+     "region": "ID",
+     "gb": 300.0,
+     "price": 28.59,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/indonesia"
+    },
+    {
+     "days": "30",
+     "region": "ID",
+     "gb": 300.0,
+     "price": 32.59,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/indonesia"
+    },
+    {
      "days": "30",
      "region": "ID",
      "gb": 50.0,
@@ -33308,6 +33328,26 @@
      "url": "https://www.airhubapp.com/esim/malaysia"
     },
     {
+     "days": "15",
+     "region": "MY",
+     "gb": 300.0,
+     "price": 28.59,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/malaysia"
+    },
+    {
+     "days": "30",
+     "region": "MY",
+     "gb": 300.0,
+     "price": 32.59,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/malaysia"
+    },
+    {
      "days": "30",
      "region": "MY",
      "gb": 50.0,
@@ -33392,6 +33432,26 @@
      "region": "HK",
      "gb": 20.0,
      "price": 16.99,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/hong-kong"
+    },
+    {
+     "days": "15",
+     "region": "HK",
+     "gb": 300.0,
+     "price": 27.99,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/hong-kong"
+    },
+    {
+     "days": "30",
+     "region": "HK",
+     "gb": 300.0,
+     "price": 29.99,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -34772,6 +34832,26 @@
      "region": "SG",
      "gb": 30.0,
      "price": 22.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/singapore"
+    },
+    {
+     "days": "15",
+     "region": "SG",
+     "gb": 300.0,
+     "price": 24.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/singapore"
+    },
+    {
+     "days": "30",
+     "region": "SG",
+     "gb": 300.0,
+     "price": 26.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -41802,6 +41882,26 @@
      "region": "TH",
      "gb": 30.0,
      "price": 18.5,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/thailand"
+    },
+    {
+     "days": "15",
+     "region": "TH",
+     "gb": 300.0,
+     "price": 22.9,
+     "currency": "USD",
+     "perks": "",
+     "notes": "",
+     "url": "https://www.airhubapp.com/esim/thailand"
+    },
+    {
+     "days": "30",
+     "region": "TH",
+     "gb": 300.0,
+     "price": 24.9,
      "currency": "USD",
      "perks": "",
      "notes": "",
@@ -56428,7 +56528,7 @@
   },
   "GigSky": {
    "status": "ok",
-   "fetchedAt": "2026-12-30T16:00Z",
+   "fetchedAt": "2026-12-31T10:40Z",
    "error": null,
    "plans": [
     {
@@ -97319,7 +97419,7 @@
   },
   "Maya": {
    "status": "ok",
-   "fetchedAt": "2026-12-30T16:00Z",
+   "fetchedAt": "2026-12-31T10:40Z",
    "error": null,
    "plans": [
     {
@@ -111092,5 +111192,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-30T16:00Z"
+ "updatedAt": "2026-12-31T10:40Z"
 }
